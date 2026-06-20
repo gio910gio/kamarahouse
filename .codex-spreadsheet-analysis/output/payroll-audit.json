@@ -1,0 +1,4172 @@
+{
+  "generatedAt": "2026-06-06T15:00:07.561701+00:00",
+  "main": {
+    "realDataRows": 6087,
+    "firstDataRow": 3,
+    "lastDataRow": 6089,
+    "dateRange": {
+      "min": "2025-01-01",
+      "max": "2026-05-31"
+    },
+    "uniqueEmployees": 20,
+    "topEmployeesByEntryCount": [
+      [
+        "რამაზ ცაბუტაშვილი",
+        879
+      ],
+      [
+        "ნიკა პავლიაშვილი",
+        665
+      ],
+      [
+        "ზვიადი მარღიშვილი",
+        608
+      ],
+      [
+        "დავითი იაშვილი",
+        608
+      ],
+      [
+        "ივანე ადუაშვილი",
+        592
+      ],
+      [
+        "ირაკლი სარსევანიძე",
+        535
+      ],
+      [
+        "ცაგო მეტივიშვილი",
+        446
+      ],
+      [
+        "მურმან გირგვლიანი",
+        398
+      ],
+      [
+        "გიორგი ყვავილაშვილი",
+        316
+      ],
+      [
+        "კახა ბოჭორიშვილი",
+        287
+      ],
+      [
+        "ომარი ძამაშვილი",
+        241
+      ],
+      [
+        "რომან ნაზარიან",
+        127
+      ],
+      [
+        "გიორგი ოსორაული",
+        125
+      ],
+      [
+        "ილია ხიზანიშვილი",
+        90
+      ],
+      [
+        "რევაზ ბენდელიანი",
+        85
+      ]
+    ],
+    "uniqueDescriptions": 47,
+    "topDescriptions": [
+      [
+        "დღე, სრული 8 საათი",
+        1210
+      ],
+      [
+        "ჭრა (2 - 3 სმ ფილები)",
+        1132
+      ],
+      [
+        "ცირკული საათობრივი",
+        693
+      ],
+      [
+        "",
+        439
+      ],
+      [
+        "საათობრივი შეფასება",
+        396
+      ],
+      [
+        "შემდუღებლის დღიური",
+        375
+      ],
+      [
+        "ბრაშთი",
+        313
+      ],
+      [
+        "შვებულება",
+        222
+      ],
+      [
+        "ჭრა: აგური, ნიჩბისი, შუბა...",
+        169
+      ],
+      [
+        "დაკალიბრება",
+        137
+      ],
+      [
+        "ჭრა ( მოზაიკა) საათობრივი",
+        121
+      ],
+      [
+        "პროფილის დამუშავება #3",
+        119
+      ],
+      [
+        "პროფილის დამუშავება #1",
+        102
+      ],
+      [
+        "ბიულეტინი",
+        74
+      ],
+      [
+        "კონტეინერის დაცლა",
+        72
+      ]
+    ],
+    "rowsByYear": [
+      [
+        "2025",
+        4361
+      ],
+      [
+        "2026",
+        1723
+      ],
+      [
+        "",
+        3
+      ]
+    ],
+    "rowsByYearMonth": [
+      {
+        "year": "",
+        "month": "",
+        "rows": 2
+      },
+      {
+        "year": "",
+        "month": "სექტემბერი",
+        "rows": 1
+      },
+      {
+        "year": "2025",
+        "month": "აგვისტო",
+        "rows": 303
+      },
+      {
+        "year": "2025",
+        "month": "აპრილი",
+        "rows": 294
+      },
+      {
+        "year": "2025",
+        "month": "დეკემბერი",
+        "rows": 392
+      },
+      {
+        "year": "2025",
+        "month": "თებერვალი",
+        "rows": 309
+      },
+      {
+        "year": "2025",
+        "month": "იანვარი",
+        "rows": 315
+      },
+      {
+        "year": "2025",
+        "month": "ივლისი",
+        "rows": 404
+      },
+      {
+        "year": "2025",
+        "month": "ივნისი",
+        "rows": 359
+      },
+      {
+        "year": "2025",
+        "month": "მაისი",
+        "rows": 350
+      },
+      {
+        "year": "2025",
+        "month": "მარტი",
+        "rows": 358
+      },
+      {
+        "year": "2025",
+        "month": "ნოემბერი",
+        "rows": 455
+      },
+      {
+        "year": "2025",
+        "month": "ოქტომბერი",
+        "rows": 416
+      },
+      {
+        "year": "2025",
+        "month": "სექტემბერი",
+        "rows": 406
+      },
+      {
+        "year": "2026",
+        "month": "აპრილი",
+        "rows": 308
+      },
+      {
+        "year": "2026",
+        "month": "თებერვალი",
+        "rows": 301
+      },
+      {
+        "year": "2026",
+        "month": "იანვარი",
+        "rows": 374
+      },
+      {
+        "year": "2026",
+        "month": "მაისი",
+        "rows": 370
+      },
+      {
+        "year": "2026",
+        "month": "მარტი",
+        "rows": 370
+      }
+    ],
+    "allRowsTotal": 560821.022793807,
+    "visibleRowsTotal": 40375.793180000015,
+    "visibleRealRows": 370,
+    "hiddenRealRows": 5717,
+    "zeroTotalRows": 26,
+    "missingTariffRows": 0,
+    "missingYearMonthRows": [
+      {
+        "row": 2769,
+        "date": "2025-09-06",
+        "employee": "მურმან გირგვლიანი",
+        "year": "",
+        "month": "სექტემბერი",
+        "amount": 90.0
+      },
+      {
+        "row": 4324,
+        "date": "2025-12-25",
+        "employee": "ივანე ადუაშვილი",
+        "year": "",
+        "month": "",
+        "amount": 90.0
+      },
+      {
+        "row": 4325,
+        "date": "2025-12-25",
+        "employee": "ივანე ადუაშვილი",
+        "year": "",
+        "month": "",
+        "amount": 5.5
+      }
+    ],
+    "missingTotalRowCount": 24,
+    "missingTotalAmount": 3326.8500000000004,
+    "missingTotalRows": [
+      {
+        "row": 342,
+        "date": "2025-02-03",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 24.0
+      },
+      {
+        "row": 369,
+        "date": "2025-02-05",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 95.1
+      },
+      {
+        "row": 385,
+        "date": "2025-02-06",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 105.89999999999999
+      },
+      {
+        "row": 399,
+        "date": "2025-02-07",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 162.0
+      },
+      {
+        "row": 411,
+        "date": "2025-02-08",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 162.0
+      },
+      {
+        "row": 418,
+        "date": "2025-02-09",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა: აგური, ნიჩბისი, შუბა...",
+        "expected": 108.0
+      },
+      {
+        "row": 431,
+        "date": "2025-02-10",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა: აგური, ნიჩბისი, შუბა...",
+        "expected": 245.0
+      },
+      {
+        "row": 445,
+        "date": "2025-02-11",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 124.80000000000001
+      },
+      {
+        "row": 453,
+        "date": "2025-02-12",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 103.5
+      },
+      {
+        "row": 465,
+        "date": "2025-02-13",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 103.5
+      },
+      {
+        "row": 474,
+        "date": "2025-02-14",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 227.10000000000002
+      },
+      {
+        "row": 483,
+        "date": "2025-02-15",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 141.60000000000002
+      },
+      {
+        "row": 484,
+        "date": "2025-02-15",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა: აგური, ნიჩბისი, შუბა...",
+        "expected": 180.0
+      },
+      {
+        "row": 494,
+        "date": "2025-02-17",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა: აგური, ნიჩბისი, შუბა...",
+        "expected": 308.0
+      },
+      {
+        "row": 507,
+        "date": "2025-02-18",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა: აგური, ნიჩბისი, შუბა...",
+        "expected": 101.0
+      },
+      {
+        "row": 508,
+        "date": "2025-02-18",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 148.5
+      },
+      {
+        "row": 524,
+        "date": "2025-02-19",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 158.39999999999998
+      },
+      {
+        "row": 525,
+        "date": "2025-02-19",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 26.549999999999997
+      },
+      {
+        "row": 532,
+        "date": "2025-02-20",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 99.60000000000001
+      },
+      {
+        "row": 542,
+        "date": "2025-02-21",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 220.5
+      },
+      {
+        "row": 554,
+        "date": "2025-02-22",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 123.30000000000001
+      },
+      {
+        "row": 555,
+        "date": "2025-02-22",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 151.5
+      },
+      {
+        "row": 567,
+        "date": "2025-02-23",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "expected": 99.0
+      },
+      {
+        "row": 570,
+        "date": "2025-02-24",
+        "employee": "რომან ნაზარიან",
+        "description": "ჭრა: აგური, ნიჩბისი, შუბა...",
+        "expected": 108.0
+      }
+    ],
+    "wrongNonblankTotalRowCount": 2,
+    "wrongNonblankTotalRows": [
+      {
+        "row": 2744,
+        "date": "2025-09-04",
+        "employee": "დავითი იაშვილი",
+        "description": "დაკალიბრება",
+        "stored": 8.52,
+        "expected": 45.066,
+        "formula": null,
+        "hasFormula": false
+      },
+      {
+        "row": 2745,
+        "date": "2025-09-04",
+        "employee": "დავითი იაშვილი",
+        "description": "ბრაშთი",
+        "stored": 22.152,
+        "expected": 45.066,
+        "formula": null,
+        "hasFormula": false
+      }
+    ],
+    "baseRateCells": {
+      "hardcodedRows": 1142,
+      "formulaRows": 4506,
+      "hardcodedDateRange": {
+        "min": "2025-01-01",
+        "max": "2025-09-04"
+      },
+      "formulaDateRange": {
+        "min": "2025-01-06",
+        "max": "2026-05-31"
+      },
+      "formulaRateMismatchSamples": []
+    },
+    "duplicateCodeGroups": 1224,
+    "duplicateCodeRowsAffected": 2571,
+    "duplicateCodeSamples": [
+      {
+        "code": "20251120010747392",
+        "rows": [
+          3,
+          4
+        ]
+      },
+      {
+        "code": "20251400010373912",
+        "rows": [
+          5,
+          6
+        ]
+      },
+      {
+        "code": "20251400010306161",
+        "rows": [
+          9,
+          38
+        ]
+      },
+      {
+        "code": "20251400010373914",
+        "rows": [
+          10,
+          11
+        ]
+      },
+      {
+        "code": "20251210010357232",
+        "rows": [
+          12,
+          13
+        ]
+      },
+      {
+        "code": "20251400010306162",
+        "rows": [
+          14,
+          30
+        ]
+      },
+      {
+        "code": "20251010210128684",
+        "rows": [
+          19,
+          20,
+          31
+        ]
+      },
+      {
+        "code": "20251400010373917",
+        "rows": [
+          22,
+          23
+        ]
+      },
+      {
+        "code": "20251400010373919",
+        "rows": [
+          28,
+          29
+        ]
+      },
+      {
+        "code": "20251120010293725",
+        "rows": [
+          33,
+          61
+        ]
+      },
+      {
+        "code": "202511500102504710",
+        "rows": [
+          36,
+          178
+        ]
+      },
+      {
+        "code": "202514000103739115",
+        "rows": [
+          45,
+          46
+        ]
+      },
+      {
+        "code": "20251400010306168",
+        "rows": [
+          52,
+          53
+        ]
+      },
+      {
+        "code": "20251010210128688",
+        "rows": [
+          57,
+          58
+        ]
+      },
+      {
+        "code": "202514000103739118",
+        "rows": [
+          59,
+          60
+        ]
+      },
+      {
+        "code": "202514000103061611",
+        "rows": [
+          67,
+          68
+        ]
+      },
+      {
+        "code": "20251120010876977",
+        "rows": [
+          70,
+          71
+        ]
+      },
+      {
+        "code": "202510102101286810",
+        "rows": [
+          72,
+          73
+        ]
+      },
+      {
+        "code": "202514000103739122",
+        "rows": [
+          81,
+          82
+        ]
+      },
+      {
+        "code": "202514000103061615",
+        "rows": [
+          92,
+          93
+        ]
+      },
+      {
+        "code": "202514000103061617",
+        "rows": [
+          103,
+          104
+        ]
+      },
+      {
+        "code": "202514000103739126",
+        "rows": [
+          107,
+          108
+        ]
+      },
+      {
+        "code": "202511200102937210",
+        "rows": [
+          110,
+          111
+        ]
+      },
+      {
+        "code": "202511200108769711",
+        "rows": [
+          112,
+          113
+        ]
+      },
+      {
+        "code": "202514000103061620",
+        "rows": [
+          117,
+          118
+        ]
+      },
+      {
+        "code": "202514000103739129",
+        "rows": [
+          125,
+          126
+        ]
+      },
+      {
+        "code": "202511200108769714",
+        "rows": [
+          130,
+          131
+        ]
+      },
+      {
+        "code": "202511200102937213",
+        "rows": [
+          135,
+          136
+        ]
+      },
+      {
+        "code": "202514000103739132",
+        "rows": [
+          150,
+          151
+        ]
+      },
+      {
+        "code": "202511500102733210",
+        "rows": [
+          153,
+          154
+        ]
+      }
+    ],
+    "sequenceMismatchCount": 1661,
+    "sequenceMismatchSamples": [
+      {
+        "row": 3,
+        "employee": "ომარი ძამაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 2.0,
+        "expected": 1,
+        "code": "20251120010747392"
+      },
+      {
+        "row": 5,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 2.0,
+        "expected": 1,
+        "code": "20251400010373912"
+      },
+      {
+        "row": 10,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 4.0,
+        "expected": 3,
+        "code": "20251400010373914"
+      },
+      {
+        "row": 12,
+        "employee": "კახა ბოჭორიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 2.0,
+        "expected": 1,
+        "code": "20251210010357232"
+      },
+      {
+        "row": 19,
+        "employee": "ივანე ადუაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 4.0,
+        "expected": 3,
+        "code": "20251010210128684"
+      },
+      {
+        "row": 22,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 7.0,
+        "expected": 6,
+        "code": "20251400010373917"
+      },
+      {
+        "row": 28,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 9.0,
+        "expected": 8,
+        "code": "20251400010373919"
+      },
+      {
+        "row": 43,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 13.0,
+        "expected": 12,
+        "code": "202514000103739113"
+      },
+      {
+        "row": 44,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 14.0,
+        "expected": 13,
+        "code": "202514000103739114"
+      },
+      {
+        "row": 45,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 15.0,
+        "expected": 14,
+        "code": "202514000103739115"
+      },
+      {
+        "row": 51,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 7.0,
+        "expected": 6,
+        "code": "20251400010306167"
+      },
+      {
+        "row": 52,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 8.0,
+        "expected": 7,
+        "code": "20251400010306168"
+      },
+      {
+        "row": 57,
+        "employee": "ივანე ადუაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 8.0,
+        "expected": 7,
+        "code": "20251010210128688"
+      },
+      {
+        "row": 59,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 18.0,
+        "expected": 17,
+        "code": "202514000103739118"
+      },
+      {
+        "row": 66,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 10.0,
+        "expected": 9,
+        "code": "202514000103061610"
+      },
+      {
+        "row": 67,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 11.0,
+        "expected": 10,
+        "code": "202514000103061611"
+      },
+      {
+        "row": 70,
+        "employee": "დავითი იაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 7.0,
+        "expected": 6,
+        "code": "20251120010876977"
+      },
+      {
+        "row": 72,
+        "employee": "ივანე ადუაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 10.0,
+        "expected": 9,
+        "code": "202510102101286810"
+      },
+      {
+        "row": 80,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 21.0,
+        "expected": 20,
+        "code": "202514000103739121"
+      },
+      {
+        "row": 81,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 22.0,
+        "expected": 21,
+        "code": "202514000103739122"
+      },
+      {
+        "row": 91,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 14.0,
+        "expected": 13,
+        "code": "202514000103061614"
+      },
+      {
+        "row": 92,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 15.0,
+        "expected": 14,
+        "code": "202514000103061615"
+      },
+      {
+        "row": 103,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 17.0,
+        "expected": 16,
+        "code": "202514000103061617"
+      },
+      {
+        "row": 107,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 26.0,
+        "expected": 25,
+        "code": "202514000103739126"
+      },
+      {
+        "row": 110,
+        "employee": "ზვიადი მარღიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 10.0,
+        "expected": 9,
+        "code": "202511200102937210"
+      },
+      {
+        "row": 112,
+        "employee": "დავითი იაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 11.0,
+        "expected": 10,
+        "code": "202511200108769711"
+      },
+      {
+        "row": 116,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 19.0,
+        "expected": 18,
+        "code": "202514000103061619"
+      },
+      {
+        "row": 117,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 20.0,
+        "expected": 19,
+        "code": "202514000103061620"
+      },
+      {
+        "row": 124,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 28.0,
+        "expected": 27,
+        "code": "202514000103739128"
+      },
+      {
+        "row": 125,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 29.0,
+        "expected": 28,
+        "code": "202514000103739129"
+      },
+      {
+        "row": 130,
+        "employee": "დავითი იაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 14.0,
+        "expected": 13,
+        "code": "202511200108769714"
+      },
+      {
+        "row": 135,
+        "employee": "ზვიადი მარღიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 13.0,
+        "expected": 12,
+        "code": "202511200102937213"
+      },
+      {
+        "row": 150,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 32.0,
+        "expected": 31,
+        "code": "202514000103739132"
+      },
+      {
+        "row": 153,
+        "employee": "ილია ხიზანიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 10.0,
+        "expected": 9,
+        "code": "202511500102733210"
+      },
+      {
+        "row": 157,
+        "employee": "ზვიადი მარღიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 16.0,
+        "expected": 15,
+        "code": "202511200102937216"
+      },
+      {
+        "row": 158,
+        "employee": "ზვიადი მარღიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 17.0,
+        "expected": 16,
+        "code": "202511200102937217"
+      },
+      {
+        "row": 165,
+        "employee": "ილია ხიზანიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 12.0,
+        "expected": 11,
+        "code": "202511500102733212"
+      },
+      {
+        "row": 170,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 25.0,
+        "expected": 24,
+        "code": "202514000103061625"
+      },
+      {
+        "row": 171,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 26.0,
+        "expected": 25,
+        "code": "202514000103061626"
+      },
+      {
+        "row": 172,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 27.0,
+        "expected": 26,
+        "code": "202514000103061627"
+      },
+      {
+        "row": 173,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 28.0,
+        "expected": 27,
+        "code": "202514000103061628"
+      },
+      {
+        "row": 182,
+        "employee": "ივანე ადუაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 21.0,
+        "expected": 20,
+        "code": "202510102101286821"
+      },
+      {
+        "row": 191,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 31.0,
+        "expected": 30,
+        "code": "202514000103061631"
+      },
+      {
+        "row": 192,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 32.0,
+        "expected": 31,
+        "code": "202514000103061632"
+      },
+      {
+        "row": 193,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 33.0,
+        "expected": 32,
+        "code": "202514000103061633"
+      },
+      {
+        "row": 194,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 34.0,
+        "expected": 33,
+        "code": "202514000103061634"
+      },
+      {
+        "row": 200,
+        "employee": "ნიკა პავლიაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 39.0,
+        "expected": 38,
+        "code": "202514000103739139"
+      },
+      {
+        "row": 206,
+        "employee": "ზვიადი მარღიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 22.0,
+        "expected": 21,
+        "code": "202511200102937222"
+      },
+      {
+        "row": 207,
+        "employee": "ზვიადი მარღიშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 23.0,
+        "expected": 22,
+        "code": "202511200102937223"
+      },
+      {
+        "row": 211,
+        "employee": "რამაზ ცაბუტაშვილი",
+        "year": "2025",
+        "month": "იანვარი",
+        "stored": 36.0,
+        "expected": 35,
+        "code": "202514000103061636"
+      }
+    ],
+    "tariffMismatchSamples": [
+      {
+        "row": 5,
+        "description": "საათობრივი შეფასება",
+        "storedBaseRate": 7.5,
+        "tariffRate": 11.25
+      },
+      {
+        "row": 7,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 8,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 9,
+        "description": "შვებულება",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 14,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 18,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 20,
+        "description": "საათობრივი შეფასება",
+        "storedBaseRate": 7.5,
+        "tariffRate": 11.25
+      },
+      {
+        "row": 24,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 26,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 27,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 31,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 34,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 35,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 41,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 43,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 44,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 45,
+        "description": "საათობრივი შეფასება",
+        "storedBaseRate": 7.5,
+        "tariffRate": 11.25
+      },
+      {
+        "row": 47,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 48,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 49,
+        "description": "შვებულება",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 51,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 52,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 53,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 56,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 58,
+        "description": "საათობრივი შეფასება",
+        "storedBaseRate": 7.5,
+        "tariffRate": 11.25
+      },
+      {
+        "row": 61,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 64,
+        "description": "შვებულება",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 66,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 67,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 68,
+        "description": "საათობრივი შეფასება",
+        "storedBaseRate": 7.5,
+        "tariffRate": 11.25
+      },
+      {
+        "row": 69,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 71,
+        "description": "საათობრივი შეფასება",
+        "storedBaseRate": 7.5,
+        "tariffRate": 11.25
+      },
+      {
+        "row": 74,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 76,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 78,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 79,
+        "description": "შვებულება",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 80,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 81,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 82,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 83,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 91,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 92,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 93,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 95,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 98,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 99,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 101,
+        "description": "დღე, სრული 8 საათი",
+        "storedBaseRate": 60.0,
+        "tariffRate": 90.0
+      },
+      {
+        "row": 103,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      },
+      {
+        "row": 104,
+        "description": "საათობრივი შეფასება",
+        "storedBaseRate": 7.5,
+        "tariffRate": 11.25
+      },
+      {
+        "row": 108,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "storedBaseRate": 3.0,
+        "tariffRate": 4.0
+      }
+    ]
+  },
+  "mainFilter": {
+    "range": "A2:R9794",
+    "details": [
+      {
+        "columnId": 3,
+        "values": []
+      }
+    ]
+  },
+  "tariffs": {
+    "count": 86,
+    "rows": [
+      {
+        "row": 1,
+        "description": "წარმოების ტაბელი",
+        "category": "",
+        "rate": 0.0
+      },
+      {
+        "row": 2,
+        "description": "შესრულებული სამუშაოს დასახელება",
+        "category": "განზომილება",
+        "rate": null
+      },
+      {
+        "row": 4,
+        "description": "დაკერნერება            #(წყვილი)",
+        "category": "მ2",
+        "rate": 2.0
+      },
+      {
+        "row": 5,
+        "description": "დაბუჩარდება დიდი დანადგარით",
+        "category": "მ2",
+        "rate": 2.0
+      },
+      {
+        "row": 6,
+        "description": "დაკერნერება",
+        "category": "მ2",
+        "rate": 2.0
+      },
+      {
+        "row": 7,
+        "description": "პროფილი  \"კარნიზის დანადგარი\"",
+        "category": "გ/მ",
+        "rate": 5.0
+      },
+      {
+        "row": 8,
+        "description": "კონტეინერის დაცლა",
+        "category": "ცალი",
+        "rate": 30.0
+      },
+      {
+        "row": 9,
+        "description": "კიდეების დაკერნერება (ხელით)",
+        "category": "გ/მ",
+        "rate": 5.0
+      },
+      {
+        "row": 10,
+        "description": "ნახევარფაბრიკატის წარმოება",
+        "category": "მ2",
+        "rate": 5.0
+      },
+      {
+        "row": 11,
+        "description": "პოლირება",
+        "category": "მ2",
+        "rate": 2.0
+      },
+      {
+        "row": 12,
+        "description": "ჭრა (მრავალხერხა)",
+        "category": "მ2",
+        "rate": 3.0
+      },
+      {
+        "row": 13,
+        "description": "თერმულათ დამუშავება",
+        "category": "მ2",
+        "rate": 0.0
+      },
+      {
+        "row": 14,
+        "description": "გალტირება 10-10-10 / 30-30-30 / 7-10-20",
+        "category": "მ2",
+        "rate": 5.0
+      },
+      {
+        "row": 15,
+        "description": "გალტირება",
+        "category": "მ2",
+        "rate": 0.0
+      },
+      {
+        "row": 16,
+        "description": "ფილის ზედაპირის ჩამომტვრეა",
+        "category": "მ2",
+        "rate": 5.0
+      },
+      {
+        "row": 17,
+        "description": "დაკალიბრება",
+        "category": "მ2",
+        "rate": 2.0
+      },
+      {
+        "row": 18,
+        "description": "მივლინება საათობრივი",
+        "category": "1სთ",
+        "rate": 3.75
+      },
+      {
+        "row": 19,
+        "description": "დასვენება",
+        "category": "დღე",
+        "rate": 90.0
+      },
+      {
+        "row": 20,
+        "description": "ბრაშთი",
+        "category": "მ2",
+        "rate": 2.0
+      },
+      {
+        "row": 21,
+        "description": "შემდუღებლის დღიური",
+        "category": "დღე",
+        "rate": 90.0
+      },
+      {
+        "row": 22,
+        "description": "საათობრივი შეფასება",
+        "category": "1სთ",
+        "rate": 11.25
+      },
+      {
+        "row": 23,
+        "description": "დღე, სრული 8 საათი",
+        "category": "დღე",
+        "rate": 90.0
+      },
+      {
+        "row": 24,
+        "description": "შვებულება",
+        "category": "დღე",
+        "rate": 90.0
+      },
+      {
+        "row": 25,
+        "description": "დამატებითი",
+        "category": "დღე",
+        "rate": 90.0
+      },
+      {
+        "row": 26,
+        "description": "ცირკული საათობრივი",
+        "category": "1სთ",
+        "rate": 15.0
+      },
+      {
+        "row": 27,
+        "description": "ბიულეტინი",
+        "category": "დღე",
+        "rate": 90.0
+      },
+      {
+        "row": 33,
+        "description": "ჭრების ტაბელი",
+        "category": "",
+        "rate": 0.0
+      },
+      {
+        "row": 34,
+        "description": "შესრულებული სამუშაოს დასახელება",
+        "category": "განზომილება",
+        "rate": null
+      },
+      {
+        "row": 36,
+        "description": "ჭრა: აგური, ნიჩბისი, შუბა...",
+        "category": "მ2",
+        "rate": 10.0
+      },
+      {
+        "row": 37,
+        "description": "ჭრა (2 - 3 სმ ფილები)",
+        "category": "მ2",
+        "rate": 4.0
+      },
+      {
+        "row": 38,
+        "description": "ჭრა (4 - 5 სმ ფილები)",
+        "category": "მ2",
+        "rate": 5.0
+      },
+      {
+        "row": 39,
+        "description": "ჭრა (6 - 7 სმ ფილები)",
+        "category": "მ2",
+        "rate": 7.0
+      },
+      {
+        "row": 40,
+        "description": "ჭრა (8 - 9 სმ ფილები)",
+        "category": "მ2",
+        "rate": 9.0
+      },
+      {
+        "row": 41,
+        "description": "ჭრა (10-15 სმ ფილები)",
+        "category": "მ2",
+        "rate": 10.0
+      },
+      {
+        "row": 42,
+        "description": "ჭრა (მ3)",
+        "category": "მ3",
+        "rate": 120.0
+      },
+      {
+        "row": 43,
+        "description": "ჭრა (ცალი)",
+        "category": "ცალი",
+        "rate": 0.0
+      },
+      {
+        "row": 44,
+        "description": "ჭრა \"კუთხე\" (ნიჩბისი, შუბა..... )",
+        "category": "გ/მ",
+        "rate": 5.0
+      },
+      {
+        "row": 45,
+        "description": "ჭრა ( 45- გრადუსი)",
+        "category": "გ/მ",
+        "rate": 2.0
+      },
+      {
+        "row": 46,
+        "description": "ფილის  ზედაპირის დაფრეზვა",
+        "category": "მ2",
+        "rate": 10.0
+      },
+      {
+        "row": 47,
+        "description": "ფილის ზედაპირის ინტენსიური დაფრეზვა",
+        "category": "მ2",
+        "rate": 12.0
+      },
+      {
+        "row": 48,
+        "description": "ხერხით გაზოლვა  (საწვიმური)",
+        "category": "გ/მ",
+        "rate": 0.5
+      },
+      {
+        "row": 49,
+        "description": "ფილის ფრეზით გაფრეზვა (გაღარვა)",
+        "category": "გ/მ",
+        "rate": 2.0
+      },
+      {
+        "row": 50,
+        "description": "ფრეზი; კარნიზი; (პროფილის გატარება)",
+        "category": "გ/მ",
+        "rate": 3.0
+      },
+      {
+        "row": 51,
+        "description": "ფილის ზედაპირის დასკრეჩვა",
+        "category": "მ2",
+        "rate": 3.0
+      },
+      {
+        "row": 52,
+        "description": "ჭრა ( 20-20 ; 30-30)",
+        "category": "მ2",
+        "rate": 4.0
+      },
+      {
+        "row": 53,
+        "description": "ჭრა ( მოზაიკა)",
+        "category": "ცალი",
+        "rate": 80.0
+      },
+      {
+        "row": 54,
+        "description": "ჭრა ( მოზაიკა) საათობრივი",
+        "category": "ცალი",
+        "rate": 10.0
+      },
+      {
+        "row": 55,
+        "description": "ბოლო სახის მიცემა",
+        "category": "მ2",
+        "rate": 5.0
+      },
+      {
+        "row": 56,
+        "description": "ჭრა დაციტი (2 - 3 სმ ფილები)",
+        "category": "მ2",
+        "rate": 4.0
+      },
+      {
+        "row": 63,
+        "description": "დღიური  სამუშაოები",
+        "category": "კ/დღე",
+        "rate": 0.0
+      },
+      {
+        "row": 69,
+        "description": "ხელით დამუშავების ტაბელი",
+        "category": "",
+        "rate": 0.0
+      },
+      {
+        "row": 70,
+        "description": "შესრულებული სამუშაოს დასახელება",
+        "category": "განზომილება",
+        "rate": null
+      },
+      {
+        "row": 73,
+        "description": "ზედაპირის პოლიზება",
+        "category": "დმ",
+        "rate": 1.0
+      },
+      {
+        "row": 74,
+        "description": "ზედაპირის გადათლა, გაპრიალება",
+        "category": "დმ",
+        "rate": 5.0
+      },
+      {
+        "row": 75,
+        "description": "ზედაპირის გადათლა",
+        "category": "დმ",
+        "rate": 3.0
+      },
+      {
+        "row": 76,
+        "description": "შემოჭრა, დამუშავება",
+        "category": "გ/მ",
+        "rate": 25.0
+      },
+      {
+        "row": 77,
+        "description": "ნაკეთობა",
+        "category": "ცალი",
+        "rate": 0.0
+      },
+      {
+        "row": 78,
+        "description": "კიდეების დაბრაშთვა",
+        "category": "გ/მ",
+        "rate": 7.0
+      },
+      {
+        "row": 79,
+        "description": "პროფილის დამუშავება #1",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 80,
+        "description": "პროფილის დამუშავება #2",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 81,
+        "description": "პროფილის დამუშავება #3",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 82,
+        "description": "პროფილის დამუშავება #4",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 83,
+        "description": "პროფილის დამუშავება #5",
+        "category": "",
+        "rate": 10.0
+      },
+      {
+        "row": 84,
+        "description": "პროფილის დამუშავება #6",
+        "category": "",
+        "rate": 9.0
+      },
+      {
+        "row": 85,
+        "description": "პროფილის დამუშავება #7",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 86,
+        "description": "პროფილის დამუშავება #8",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 87,
+        "description": "პროფილის დამუშავება #9",
+        "category": "",
+        "rate": 10.0
+      },
+      {
+        "row": 88,
+        "description": "პროფილის დამუშავება #10",
+        "category": "",
+        "rate": 0.0
+      },
+      {
+        "row": 89,
+        "description": "პროფილის დამუშავება #11",
+        "category": "",
+        "rate": 15.0
+      },
+      {
+        "row": 90,
+        "description": "პროფილის დამუშავება #12",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 91,
+        "description": "პროფილის დამუშავება #13",
+        "category": "",
+        "rate": 7.0
+      },
+      {
+        "row": 92,
+        "description": "პროფილის დამუშავება #14",
+        "category": "",
+        "rate": 25.0
+      },
+      {
+        "row": 93,
+        "description": "პროფილის დამუშავება #15",
+        "category": "",
+        "rate": 18.0
+      },
+      {
+        "row": 94,
+        "description": "პროფილის დამუშავება #16",
+        "category": "",
+        "rate": 12.0
+      },
+      {
+        "row": 95,
+        "description": "პროფილის დამუშავება #17",
+        "category": "",
+        "rate": 12.0
+      },
+      {
+        "row": 96,
+        "description": "პროფილის დამუშავება #18",
+        "category": "",
+        "rate": 10.0
+      },
+      {
+        "row": 97,
+        "description": "პროფილის დამუშავება #19",
+        "category": "",
+        "rate": 12.0
+      },
+      {
+        "row": 98,
+        "description": "პროფილის დამუშავება #20",
+        "category": "",
+        "rate": 12.0
+      },
+      {
+        "row": 99,
+        "description": "პროფილის დამუშავება #21",
+        "category": "",
+        "rate": 12.0
+      },
+      {
+        "row": 100,
+        "description": "პროფილის დამუშავება #22",
+        "category": "",
+        "rate": 15.0
+      },
+      {
+        "row": 101,
+        "description": "პროფილის დამუშავება #23",
+        "category": "",
+        "rate": 15.0
+      },
+      {
+        "row": 102,
+        "description": "პროფილის დამუშავება #24",
+        "category": "",
+        "rate": 12.0
+      },
+      {
+        "row": 103,
+        "description": "პროფილის დამუშავება #25",
+        "category": "",
+        "rate": 25.0
+      },
+      {
+        "row": 104,
+        "description": "პროფილის დამუშავება #26",
+        "category": "",
+        "rate": 12.0
+      },
+      {
+        "row": 105,
+        "description": "პროფილის დამუშავება #27",
+        "category": "",
+        "rate": 10.0
+      },
+      {
+        "row": 106,
+        "description": "პროფილის დამუშავება #28",
+        "category": "",
+        "rate": 25.0
+      }
+    ]
+  },
+  "employees": {
+    "count": 85,
+    "rows": [
+      {
+        "row": 1,
+        "personalId": "პ/ნ",
+        "employee": "სახელი გვარი",
+        "otherValues": {
+          "A": "პ/ნ",
+          "B": "სახელი გვარი",
+          "C": "გრ.მ",
+          "D": "მ3",
+          "E": "კვ/მ",
+          "F": "ცალი",
+          "G": "დღიური"
+        }
+      },
+      {
+        "row": 2,
+        "personalId": "53001017454",
+        "employee": "ავთანდილ ჯავახაძე",
+        "otherValues": {
+          "A": "53001017454",
+          "B": "ავთანდილ ჯავახაძე"
+        }
+      },
+      {
+        "row": 3,
+        "personalId": "12001082900",
+        "employee": "ალექსანდრე ლალიაშვილი",
+        "otherValues": {
+          "A": "12001082900",
+          "B": "ალექსანდრე ლალიაშვილი"
+        }
+      },
+      {
+        "row": 4,
+        "personalId": "01005008320",
+        "employee": "ალექსანდრე შერვაშიძე",
+        "otherValues": {
+          "A": "01005008320",
+          "B": "ალექსანდრე შერვაშიძე"
+        }
+      },
+      {
+        "row": 5,
+        "personalId": "12001092191",
+        "employee": "ბექა ასლამაზიშვილი",
+        "otherValues": {
+          "A": "12001092191",
+          "B": "ბექა ასლამაზიშვილი"
+        }
+      },
+      {
+        "row": 6,
+        "personalId": "12003000673",
+        "employee": "გივი იაშვილი",
+        "otherValues": {
+          "A": "12003000673",
+          "B": "გივი იაშვილი"
+        }
+      },
+      {
+        "row": 7,
+        "personalId": "39001000277",
+        "employee": "გიორგი მაჭავარიანი",
+        "otherValues": {
+          "A": "39001000277",
+          "B": "გიორგი მაჭავარიანი"
+        }
+      },
+      {
+        "row": 8,
+        "personalId": "12001030395",
+        "employee": "გიორგი ტაბლიაშვილი",
+        "otherValues": {
+          "A": "12001030395",
+          "B": "გიორგი ტაბლიაშვილი"
+        }
+      },
+      {
+        "row": 9,
+        "personalId": "35001123600",
+        "employee": "გიორგი ყვავილაშვილი",
+        "otherValues": {
+          "A": "35001123600",
+          "B": "გიორგი ყვავილაშვილი",
+          "G": "50"
+        }
+      },
+      {
+        "row": 10,
+        "personalId": "22001018546",
+        "employee": "დავით ახალმოსულიშვილი",
+        "otherValues": {
+          "A": "22001018546",
+          "B": "დავით ახალმოსულიშვილი"
+        }
+      },
+      {
+        "row": 11,
+        "personalId": "62005006648",
+        "employee": "დავით კუხალაშვილი",
+        "otherValues": {
+          "A": "62005006648",
+          "B": "დავით კუხალაშვილი"
+        }
+      },
+      {
+        "row": 12,
+        "personalId": "39001002152",
+        "employee": "დავით მაჭავარიანი",
+        "otherValues": {
+          "A": "39001002152",
+          "B": "დავით მაჭავარიანი"
+        }
+      },
+      {
+        "row": 13,
+        "personalId": "60001055001",
+        "employee": "დავით უგულავა",
+        "otherValues": {
+          "A": "60001055001",
+          "B": "დავით უგულავა"
+        }
+      },
+      {
+        "row": 14,
+        "personalId": "01111099629",
+        "employee": "დავით შანშაშვილი",
+        "otherValues": {
+          "A": "01111099629",
+          "B": "დავით შანშაშვილი"
+        }
+      },
+      {
+        "row": 15,
+        "personalId": "15001027292",
+        "employee": "დავითი ხიზანაშვილი",
+        "otherValues": {
+          "A": "15001027292",
+          "B": "დავითი ხიზანაშვილი"
+        }
+      },
+      {
+        "row": 16,
+        "personalId": "01001066815",
+        "employee": "ელენე კახიშვილი",
+        "otherValues": {
+          "A": "01001066815",
+          "B": "ელენე კახიშვილი"
+        }
+      },
+      {
+        "row": 17,
+        "personalId": "59001104444",
+        "employee": "ვარდო ცერცვაძე",
+        "otherValues": {
+          "A": "59001104444",
+          "B": "ვარდო ცერცვაძე"
+        }
+      },
+      {
+        "row": 18,
+        "personalId": "01011097161",
+        "employee": "ზაალ ზაალიშვილი",
+        "otherValues": {
+          "A": "01011097161",
+          "B": "ზაალ ზაალიშვილი"
+        }
+      },
+      {
+        "row": 19,
+        "personalId": "55001004951",
+        "employee": "ზაზა კოპალიანი",
+        "otherValues": {
+          "A": "55001004951",
+          "B": "ზაზა კოპალიანი"
+        }
+      },
+      {
+        "row": 20,
+        "personalId": "28001012501",
+        "employee": "ზაზა ჭკადუა",
+        "otherValues": {
+          "A": "28001012501",
+          "B": "ზაზა ჭკადუა"
+        }
+      },
+      {
+        "row": 21,
+        "personalId": "01016009691",
+        "employee": "ზვიადი რეხვიაშვილი",
+        "otherValues": {
+          "A": "01016009691",
+          "B": "ზვიადი რეხვიაშვილი"
+        }
+      },
+      {
+        "row": 22,
+        "personalId": "35001118922",
+        "employee": "ზურაბი ფანცულაია",
+        "otherValues": {
+          "A": "35001118922",
+          "B": "ზურაბი ფანცულაია"
+        }
+      },
+      {
+        "row": 23,
+        "personalId": "01027056592",
+        "employee": "ზურაბი ჯანგულაშვილი",
+        "otherValues": {
+          "A": "01027056592",
+          "B": "ზურაბი ჯანგულაშვილი",
+          "C": "3",
+          "E": "3",
+          "G": "110"
+        }
+      },
+      {
+        "row": 24,
+        "personalId": "22001013269",
+        "employee": "იაგო პოჩიკაშვილი",
+        "otherValues": {
+          "A": "22001013269",
+          "B": "იაგო პოჩიკაშვილი"
+        }
+      },
+      {
+        "row": 25,
+        "personalId": "15001027332",
+        "employee": "ილია ხიზანიშვილი",
+        "otherValues": {
+          "A": "15001027332",
+          "B": "ილია ხიზანიშვილი",
+          "C": "7",
+          "F": "80"
+        }
+      },
+      {
+        "row": 26,
+        "personalId": "62001021658",
+        "employee": "იმედა ლაშხია",
+        "otherValues": {
+          "A": "62001021658",
+          "B": "იმედა ლაშხია"
+        }
+      },
+      {
+        "row": 27,
+        "personalId": "35001013608",
+        "employee": "ინგა გელაშვილი",
+        "otherValues": {
+          "A": "35001013608",
+          "B": "ინგა გელაშვილი"
+        }
+      },
+      {
+        "row": 28,
+        "personalId": "10001051330",
+        "employee": "ზურაბ ექიზაშვილი",
+        "otherValues": {
+          "A": "10001051330",
+          "B": "ზურაბ ექიზაშვილი"
+        }
+      },
+      {
+        "row": 29,
+        "personalId": "40001015115",
+        "employee": "კახაბერ ბიკაშვილი",
+        "otherValues": {
+          "A": "40001015115",
+          "B": "კახაბერ ბიკაშვილი"
+        }
+      },
+      {
+        "row": 30,
+        "personalId": "01013013246",
+        "employee": "კობა გოგიაშვილი",
+        "otherValues": {
+          "A": "01013013246",
+          "B": "კობა გოგიაშვილი"
+        }
+      },
+      {
+        "row": 31,
+        "personalId": "01029011792",
+        "employee": "ლევან ახრახაძე",
+        "otherValues": {
+          "A": "01029011792",
+          "B": "ლევან ახრახაძე"
+        }
+      },
+      {
+        "row": 32,
+        "personalId": "01211099132",
+        "employee": "ლევან მაჭავარიანი",
+        "otherValues": {
+          "A": "01211099132",
+          "B": "ლევან მაჭავარიანი"
+        }
+      },
+      {
+        "row": 33,
+        "personalId": "12001083313",
+        "employee": "მიხეილ ქავთარაძე",
+        "otherValues": {
+          "A": "12001083313",
+          "B": "მიხეილ ქავთარაძე"
+        }
+      },
+      {
+        "row": 34,
+        "personalId": "01017037270",
+        "employee": "ნანა ჭკუასელი",
+        "otherValues": {
+          "A": "01017037270",
+          "B": "ნანა ჭკუასელი"
+        }
+      },
+      {
+        "row": 35,
+        "personalId": "35001096726",
+        "employee": "ნანი სომხიევა",
+        "otherValues": {
+          "A": "35001096726",
+          "B": "ნანი სომხიევა"
+        }
+      },
+      {
+        "row": 36,
+        "personalId": "01027082314",
+        "employee": "ნიკა გოგიაშვილი",
+        "otherValues": {
+          "A": "01027082314",
+          "B": "ნიკა გოგიაშვილი"
+        }
+      },
+      {
+        "row": 37,
+        "personalId": "40001037391",
+        "employee": "ნიკა პავლიაშვილი",
+        "otherValues": {
+          "A": "40001037391",
+          "B": "ნიკა პავლიაშვილი",
+          "C": "6",
+          "E": "2",
+          "F": "80",
+          "G": "50"
+        }
+      },
+      {
+        "row": 38,
+        "personalId": "01017054417",
+        "employee": "ნინო რაჯებაშვილი",
+        "otherValues": {
+          "A": "01017054417",
+          "B": "ნინო რაჯებაშვილი"
+        }
+      },
+      {
+        "row": 39,
+        "personalId": "60001074444",
+        "employee": "ოთარ ქუთათელაძე",
+        "otherValues": {
+          "A": "60001074444",
+          "B": "ოთარ ქუთათელაძე"
+        }
+      },
+      {
+        "row": 40,
+        "personalId": "12001074739",
+        "employee": "ომარი ძამაშვილი",
+        "otherValues": {
+          "A": "12001074739",
+          "B": "ომარი ძამაშვილი",
+          "G": "50"
+        }
+      },
+      {
+        "row": 41,
+        "personalId": "38001004153",
+        "employee": "პაატა მაჭარაშვილი",
+        "otherValues": {
+          "A": "38001004153",
+          "B": "პაატა მაჭარაშვილი"
+        }
+      },
+      {
+        "row": 42,
+        "personalId": "35001099027",
+        "employee": "პაატა მუმლაძე",
+        "otherValues": {
+          "A": "35001099027",
+          "B": "პაატა მუმლაძე",
+          "G": "50"
+        }
+      },
+      {
+        "row": 43,
+        "personalId": "40001030616",
+        "employee": "რამაზ ცაბუტაშვილი",
+        "otherValues": {
+          "A": "40001030616",
+          "B": "რამაზ ცაბუტაშვილი",
+          "D": "120",
+          "E": "10",
+          "F": "120",
+          "G": "90"
+        }
+      },
+      {
+        "row": 44,
+        "personalId": "62003003062",
+        "employee": "რევაზ ბენდელიანი",
+        "otherValues": {
+          "A": "62003003062",
+          "B": "რევაზ ბენდელიანი",
+          "C": "10",
+          "F": "50"
+        }
+      },
+      {
+        "row": 45,
+        "personalId": "01008035858",
+        "employee": "სოფიო მიმინოშვილი",
+        "otherValues": {
+          "A": "01008035858",
+          "B": "სოფიო მიმინოშვილი"
+        }
+      },
+      {
+        "row": 46,
+        "personalId": "01028006330",
+        "employee": "შალვა გავაშელიშვილი",
+        "otherValues": {
+          "A": "01028006330",
+          "B": "შალვა გავაშელიშვილი"
+        }
+      },
+      {
+        "row": 47,
+        "personalId": "01008025067",
+        "employee": "გიორგი კოსტავა",
+        "otherValues": {
+          "A": "01008025067",
+          "B": "გიორგი კოსტავა"
+        }
+      },
+      {
+        "row": 48,
+        "personalId": "57001027484",
+        "employee": "ცაგო მეტივიშვილი",
+        "otherValues": {
+          "A": "57001027484",
+          "B": "ცაგო მეტივიშვილი"
+        }
+      },
+      {
+        "row": 49,
+        "personalId": "60001110754",
+        "employee": "გიორგი კვახაჯელიძე",
+        "otherValues": {
+          "A": "60001110754",
+          "B": "გიორგი კვახაჯელიძე"
+        }
+      },
+      {
+        "row": 50,
+        "personalId": "26001015085",
+        "employee": "გიორგი რუხაძე",
+        "otherValues": {
+          "A": "26001015085",
+          "B": "გიორგი რუხაძე"
+        }
+      },
+      {
+        "row": 51,
+        "personalId": "12002001531",
+        "employee": "მანუჩარ მაისურაძე",
+        "otherValues": {
+          "A": "12002001531",
+          "B": "მანუჩარ მაისურაძე"
+        }
+      },
+      {
+        "row": 52,
+        "personalId": "40001035579",
+        "employee": "შალვა ბახტურიძე",
+        "otherValues": {
+          "A": "40001035579",
+          "B": "შალვა ბახტურიძე"
+        }
+      },
+      {
+        "row": 53,
+        "personalId": "35001121748",
+        "employee": "გოგა ქარჩავა",
+        "otherValues": {
+          "A": "35001121748",
+          "B": "გოგა ქარჩავა"
+        }
+      },
+      {
+        "row": 54,
+        "personalId": "12001040265",
+        "employee": "გიორგი იაშვილი",
+        "otherValues": {
+          "A": "12001040265",
+          "B": "გიორგი იაშვილი"
+        }
+      },
+      {
+        "row": 55,
+        "personalId": "12001087697",
+        "employee": "დავითი იაშვილი",
+        "otherValues": {
+          "A": "12001087697",
+          "B": "დავითი იაშვილი",
+          "E": "10",
+          "F": "90",
+          "G": "50"
+        }
+      },
+      {
+        "row": 56,
+        "personalId": "01026013093",
+        "employee": "კონსტანტინე სააკაშვილი",
+        "otherValues": {
+          "A": "01026013093",
+          "B": "კონსტანტინე სააკაშვილი"
+        }
+      },
+      {
+        "row": 57,
+        "personalId": "01011004382",
+        "employee": "ხვიჩა ბიწაძე",
+        "otherValues": {
+          "A": "01011004382",
+          "B": "ხვიჩა ბიწაძე"
+        }
+      },
+      {
+        "row": 58,
+        "personalId": "38001048157",
+        "employee": "ომარი გვეხიძე",
+        "otherValues": {
+          "A": "38001048157",
+          "B": "ომარი გვეხიძე"
+        }
+      },
+      {
+        "row": 59,
+        "personalId": "01001092211",
+        "employee": "ნოდარ პაპაშვილი",
+        "otherValues": {
+          "A": "01001092211",
+          "B": "ნოდარ პაპაშვილი"
+        }
+      },
+      {
+        "row": 60,
+        "personalId": "21001035723",
+        "employee": "კახა ბოჭორიშვილი",
+        "otherValues": {
+          "A": "21001035723",
+          "B": "კახა ბოჭორიშვილი",
+          "C": "7",
+          "F": "100"
+        }
+      },
+      {
+        "row": 61,
+        "personalId": "15001025047",
+        "employee": "ირაკლი სარსევანიძე",
+        "otherValues": {
+          "A": "15001025047",
+          "B": "ირაკლი სარსევანიძე",
+          "C": "7",
+          "F": "40"
+        }
+      },
+      {
+        "row": 62,
+        "personalId": "12001029372",
+        "employee": "ზვიადი მარღიშვილი",
+        "otherValues": {
+          "A": "12001029372",
+          "B": "ზვიადი მარღიშვილი",
+          "E": "2",
+          "F": "30",
+          "G": "50"
+        }
+      },
+      {
+        "row": 63,
+        "personalId": "39001013101",
+        "employee": "ლელა ბოჭორიშვილი",
+        "otherValues": {
+          "A": "39001013101",
+          "B": "ლელა ბოჭორიშვილი"
+        }
+      },
+      {
+        "row": 64,
+        "personalId": "62302014596",
+        "employee": "სულხანი ფარულავა",
+        "otherValues": {
+          "A": "62302014596",
+          "B": "სულხანი ფარულავა"
+        }
+      },
+      {
+        "row": 65,
+        "personalId": "01008034135",
+        "employee": "ნათია სულხანიშვილი",
+        "otherValues": {
+          "A": "01008034135",
+          "B": "ნათია სულხანიშვილი"
+        }
+      },
+      {
+        "row": 66,
+        "personalId": "01024070948",
+        "employee": "მეგი ქავთარაძე",
+        "otherValues": {
+          "A": "01024070948",
+          "B": "მეგი ქავთარაძე"
+        }
+      },
+      {
+        "row": 67,
+        "personalId": "12001029267",
+        "employee": "იზა კუნელაური",
+        "otherValues": {
+          "A": "12001029267",
+          "B": "იზა კუნელაური"
+        }
+      },
+      {
+        "row": 68,
+        "personalId": "01021012868",
+        "employee": "ივანე ადუაშვილი",
+        "otherValues": {
+          "A": "01021012868",
+          "B": "ივანე ადუაშვილი"
+        }
+      },
+      {
+        "row": 69,
+        "personalId": "39001010775",
+        "employee": "ვახტანკი კოხია",
+        "otherValues": {
+          "A": "39001010775",
+          "B": "ვახტანკი კოხია"
+        }
+      },
+      {
+        "row": 70,
+        "personalId": "01030048511",
+        "employee": "თამარი კიკნაძე",
+        "otherValues": {
+          "A": "01030048511",
+          "B": "თამარი კიკნაძე"
+        }
+      },
+      {
+        "row": 71,
+        "personalId": "45001033426",
+        "employee": "მამუკა კუპრაშვილი",
+        "otherValues": {
+          "A": "45001033426",
+          "B": "მამუკა კუპრაშვილი"
+        }
+      },
+      {
+        "row": 72,
+        "personalId": "40701040742",
+        "employee": "ბარბარე მაჭარაშვილი",
+        "otherValues": {
+          "A": "40701040742",
+          "B": "ბარბარე მაჭარაშვილი"
+        }
+      },
+      {
+        "row": 73,
+        "personalId": "12001093577",
+        "employee": "მურმან გირგვლიანი",
+        "otherValues": {
+          "A": "12001093577",
+          "B": "მურმან გირგვლიანი"
+        }
+      },
+      {
+        "row": 74,
+        "personalId": "37001033623",
+        "employee": "რატი მელქაძე",
+        "otherValues": {
+          "A": "37001033623",
+          "B": "რატი მელქაძე"
+        }
+      },
+      {
+        "row": 75,
+        "personalId": "01311112156",
+        "employee": "ლუკა მაჭავარიანი",
+        "otherValues": {
+          "A": "01311112156",
+          "B": "ლუკა მაჭავარიანი"
+        }
+      },
+      {
+        "row": 76,
+        "personalId": "01017025182",
+        "employee": "რომან ნაზარიან",
+        "otherValues": {
+          "A": "01017025182",
+          "B": "რომან ნაზარიან"
+        }
+      },
+      {
+        "row": 77,
+        "personalId": "22001012298",
+        "employee": "მზია დალაქიშვილი",
+        "otherValues": {
+          "A": "22001012298",
+          "B": "მზია დალაქიშვილი"
+        }
+      },
+      {
+        "row": 78,
+        "personalId": "14001000928",
+        "employee": "გოჩა ბუჩუკური",
+        "otherValues": {
+          "A": "14001000928",
+          "B": "გოჩა ბუჩუკური"
+        }
+      },
+      {
+        "row": 79,
+        "personalId": "39001040492",
+        "employee": "ბექა  ჭანტურია",
+        "otherValues": {
+          "A": "39001040492",
+          "B": "ბექა  ჭანტურია"
+        }
+      },
+      {
+        "row": 80,
+        "personalId": "01011080488",
+        "employee": "ლაშა მაჭავარიანი",
+        "otherValues": {
+          "A": "01011080488",
+          "B": "ლაშა მაჭავარიანი"
+        }
+      },
+      {
+        "row": 81,
+        "personalId": "01024052769",
+        "employee": "ანი შეროზია",
+        "otherValues": {
+          "A": "01024052769",
+          "B": "ანი შეროზია"
+        }
+      },
+      {
+        "row": 82,
+        "personalId": "39001001878",
+        "employee": "თამაზი ბოჭორიშვილი",
+        "otherValues": {
+          "A": "39001001878",
+          "B": "თამაზი ბოჭორიშვილი"
+        }
+      },
+      {
+        "row": 83,
+        "personalId": "59004001753",
+        "employee": "გივი კახნიაშვილი",
+        "otherValues": {
+          "A": "59004001753",
+          "B": "გივი კახნიაშვილი"
+        }
+      },
+      {
+        "row": 84,
+        "personalId": "01711107629",
+        "employee": "გიორგი ოსორაული",
+        "otherValues": {
+          "A": "01711107629",
+          "B": "გიორგი ოსორაული"
+        }
+      },
+      {
+        "row": 85,
+        "personalId": "01001095909",
+        "employee": "არჩილ ჭინჭარაული",
+        "otherValues": {
+          "A": "01001095909",
+          "B": "არჩილ ჭინჭარაული"
+        }
+      }
+    ]
+  },
+  "acceptanceAct": {
+    "parameterRows": [
+      {
+        "row": 1,
+        "values": {
+          "A": "მიღება-ჩაბარების აქტი "
+        }
+      },
+      {
+        "row": 3,
+        "values": {
+          "A": "ქ. თბილისი",
+          "I": "ნოემბერი",
+          "M": "2025"
+        }
+      },
+      {
+        "row": 8,
+        "values": {
+          "A": "თანამშრომელი ქვის საჭრელი დანადგარის ოპერატორი - ირაკლი სარსევანიძე (შემდგომში "
+        }
+      },
+      {
+        "row": 14,
+        "values": {
+          "A": "#",
+          "C": "თარიღი",
+          "D": "დაკვეთის #",
+          "E": "სამუშაოს აღწერა",
+          "F": "გრ.მ",
+          "G": "მ3",
+          "H": "კვ/მ",
+          "I": "ცალი",
+          "J": "დღიური",
+          "K": "ერთ. ფასი",
+          "L": "სულ",
+          "M": "შენიშვნა"
+        }
+      },
+      {
+        "row": 15,
+        "values": {
+          "A": "1",
+          "C": "2",
+          "D": "6",
+          "E": "7",
+          "F": "8",
+          "G": "9",
+          "H": "10",
+          "I": "11",
+          "J": "12",
+          "K": "13",
+          "L": "14",
+          "M": "15",
+          "N": "16"
+        }
+      },
+      {
+        "row": 106,
+        "values": {
+          "A": "შემსრულებელი",
+          "L": "ირაკლი სარსევანიძე"
+        }
+      },
+      {
+        "row": 107,
+        "values": {}
+      }
+    ],
+    "formulaSamples": [
+      {
+        "cell": "B16",
+        "formula": "$M$3&VLOOKUP($I$3,HIDE!$A:$B,2,0)&VLOOKUP('მით-ჩაბ ამოსაბჭდი'!$L$106,'ჯამური ხელფასი'!$A:$B,2,0)&'მით-ჩაბ ამოსაბჭდი'!A16",
+        "value": "202511150010250471"
+      },
+      {
+        "cell": "C16",
+        "formula": "IFERROR(IF(VLOOKUP($B16,'ტაბელის ჟურნალი.'!$C:$R,C$15,0)=0,\"\",VLOOKUP($B16,'ტაბელის ჟურნალი.'!$C:$R,C$15,0)),\"\")",
+        "value": "45964"
+      },
+      {
+        "cell": "L16",
+        "formula": "IFERROR(IF(VLOOKUP($B16,'ტაბელის ჟურნალი.'!$C:$R,M$15,0)=0,\"\",VLOOKUP($B16,'ტაბელის ჟურნალი.'!$C:$R,M$15,0)),\"\")",
+        "value": "140"
+      },
+      {
+        "cell": "L106",
+        "formula": null,
+        "value": "ირაკლი სარსევანიძე"
+      },
+      {
+        "cell": "L107",
+        "formula": null,
+        "value": ""
+      }
+    ],
+    "autoFilter": "A15:N15",
+    "filterDetails": [],
+    "errors": []
+  },
+  "summaries": {
+    "ჯამური ხელფასი": {
+      "headerRows": [
+        {
+          "row": 1,
+          "values": {
+            "A": "სახელი",
+            "B": "2025",
+            "C": "იანვარი",
+            "H": "თებერვალი",
+            "M": "მარტი",
+            "R": "აპრილი",
+            "W": "მაისი",
+            "AB": "ივნისი",
+            "AG": "ივლისი",
+            "AL": "აგვისტო",
+            "AQ": "სექტემბერი",
+            "AV": "ოქტომბერი",
+            "BA": "ნოემბერი",
+            "BF": "დეკემბერი",
+            "BK": "2026",
+            "BL": "იანვარი",
+            "BQ": "თებერვალი",
+            "BV": "მარტი",
+            "CA": "აპრილი",
+            "CF": "მაისი",
+            "CK": "ივნისი"
+          },
+          "formulas": {}
+        },
+        {
+          "row": 2,
+          "values": {
+            "C": "ხელფასი",
+            "D": "გამომუშავება",
+            "E": "დაზღვევა",
+            "F": "კვება ",
+            "G": "ბონუსი",
+            "H": "ხელფასი",
+            "I": "გამომუშავება",
+            "J": "დაზღვევა",
+            "K": "კვება ",
+            "L": "ბონუსი",
+            "M": "ხელფასი",
+            "N": "გამომუშავება",
+            "O": "დაზღვევა",
+            "P": "კვება ",
+            "Q": "ბონუსი",
+            "R": "ხელფასი",
+            "S": "გამომუშავება",
+            "T": "დაზღვევა",
+            "U": "კვება ",
+            "V": "ბონუსი",
+            "W": "ხელფასი",
+            "X": "გამომუშავება",
+            "Y": "დაზღვევა",
+            "Z": "კვება ",
+            "AA": "ბონუსი",
+            "AB": "ხელფასი",
+            "AC": "გამომუშავება",
+            "AD": "დაზღვევა",
+            "AE": "კვება ",
+            "AF": "ბონუსი",
+            "AG": "ხელფასი",
+            "AH": "გამომუშავება",
+            "AI": "დაზღვევა",
+            "AJ": "კვება ",
+            "AK": "ბონუსი",
+            "AL": "ხელფასი",
+            "AM": "გამომუშავება",
+            "AN": "დაზღვევა",
+            "AO": "კვება ",
+            "AP": "ბონუსი",
+            "AQ": "ხელფასი",
+            "AR": "გამომუშავება",
+            "AS": "დაზღვევა",
+            "AT": "კვება ",
+            "AU": "ბონუსი",
+            "AV": "ხელფასი",
+            "AW": "გამომუშავება",
+            "AX": "დაზღვევა",
+            "AY": "კვება ",
+            "AZ": "ბონუსი",
+            "BA": "ხელფასი",
+            "BB": "გამომუშავება",
+            "BC": "დაზღვევა",
+            "BD": "კვება ",
+            "BE": "ბონუსი",
+            "BF": "ხელფასი",
+            "BG": "გამომუშავება",
+            "BH": "დაზღვევა",
+            "BI": "კვება ",
+            "BJ": "ბონუსი",
+            "BL": "ხელფასი",
+            "BM": "გამომუშავება",
+            "BN": "დაზღვევა",
+            "BO": "კვება ",
+            "BP": "ბონუსი",
+            "BQ": "ხელფასი",
+            "BR": "გამომუშავება",
+            "BS": "დაზღვევა",
+            "BT": "კვება ",
+            "BU": "ბონუსი",
+            "BV": "ხელფასი",
+            "BW": "გამომუშავება",
+            "BX": "დაზღვევა",
+            "BY": "კვება ",
+            "BZ": "ბონუსი",
+            "CA": "ხელფასი",
+            "CB": "გამომუშავება",
+            "CC": "დაზღვევა",
+            "CD": "კვება ",
+            "CE": "ბონუსი",
+            "CF": "ხელფასი",
+            "CG": "გამომუშავება",
+            "CH": "დაზღვევა",
+            "CI": "კვება ",
+            "CJ": "ბონუსი",
+            "CK": "ხელფასი",
+            "CL": "გამომუშავება",
+            "CM": "დაზღვევა",
+            "CN": "კვება ",
+            "CO": "ბონუსი"
+          },
+          "formulas": {}
+        },
+        {
+          "row": 3,
+          "values": {
+            "C": "0",
+            "D": "24614.626500000002",
+            "E": "0",
+            "F": "0",
+            "G": "0",
+            "H": "0",
+            "I": "22719.026819999999",
+            "J": "0",
+            "K": "0",
+            "L": "0",
+            "M": "0",
+            "N": "29019.489131000002",
+            "O": "0",
+            "P": "0",
+            "Q": "0",
+            "R": "0",
+            "S": "33550.93146",
+            "T": "0",
+            "U": "0",
+            "V": "0",
+            "W": "0",
+            "X": "32886.831915999996",
+            "Y": "0",
+            "Z": "0",
+            "AA": "0",
+            "AB": "0",
+            "AC": "28191.197069999998",
+            "AD": "0",
+            "AE": "0",
+            "AF": "0",
+            "AG": "0",
+            "AH": "32167.704249999999",
+            "AI": "0",
+            "AJ": "0",
+            "AK": "0",
+            "AL": "0",
+            "AM": "24376.789000000001",
+            "AN": "0",
+            "AO": "0",
+            "AP": "0",
+            "AQ": "0",
+            "AR": "36435.839359999998",
+            "AS": "0",
+            "AT": "0",
+            "AU": "0",
+            "AV": "0",
+            "AW": "42158.942835000002",
+            "AX": "0",
+            "AY": "0",
+            "AZ": "0",
+            "BA": "0",
+            "BB": "38271.740104999997",
+            "BC": "0",
+            "BD": "0",
+            "BE": "0",
+            "BF": "0",
+            "BG": "38191.620500000005",
+            "BH": "0",
+            "BI": "0",
+            "BJ": "0",
+            "BL": "0",
+            "BM": "39738.587654999996",
+            "BN": "0",
+            "BO": "0",
+            "BP": "0",
+            "BQ": "0",
+            "BR": "28696.40355180714",
+            "BS": "0",
+            "BT": "0",
+            "BU": "0",
+            "BV": "0",
+            "BW": "37379.495639999994",
+            "BX": "0",
+            "BY": "0",
+            "BZ": "0",
+            "CA": "0",
+            "CB": "31860.503820000002",
+            "CC": "0",
+            "CD": "0",
+            "CE": "0",
+            "CF": "0",
+            "CG": "40375.793180000001",
+            "CH": "0",
+            "CI": "0",
+            "CJ": "0",
+            "CK": "0",
+            "CL": "0",
+            "CM": "0",
+            "CN": "0",
+            "CO": "0"
+          },
+          "formulas": {
+            "C": "SUM(C5:C1011)",
+            "I": "SUM(I5:I1011)",
+            "R": "SUM(R5:R1011)",
+            "AB": "SUM(AB5:AB1011)",
+            "AG": "SUM(AG5:AG1011)",
+            "AQ": "SUM(AQ5:AQ1011)",
+            "AV": "SUM(AV5:AV1011)",
+            "BL": "SUM(BL5:BL1011)",
+            "BQ": "SUM(BQ5:BQ1011)",
+            "CF": "SUM(CF5:CF1011)"
+          }
+        },
+        {
+          "row": 4,
+          "values": {
+            "A": "0",
+            "B": "1",
+            "C": "3",
+            "D": "4",
+            "E": "5",
+            "F": "6",
+            "G": "7",
+            "H": "8",
+            "I": "9",
+            "J": "10",
+            "K": "11",
+            "L": "12",
+            "M": "13",
+            "N": "14",
+            "O": "15",
+            "P": "16",
+            "Q": "17",
+            "R": "18",
+            "S": "19",
+            "T": "20",
+            "U": "21",
+            "V": "22",
+            "W": "23",
+            "X": "24",
+            "Y": "25",
+            "Z": "26",
+            "AA": "27",
+            "AB": "28",
+            "AC": "29",
+            "AD": "30",
+            "AE": "31",
+            "AF": "32",
+            "AG": "33",
+            "AH": "34",
+            "AI": "35",
+            "AJ": "36",
+            "AK": "37",
+            "AL": "38",
+            "AM": "39",
+            "AN": "40",
+            "AO": "41",
+            "AP": "42",
+            "AQ": "43",
+            "AR": "44",
+            "AS": "45",
+            "AT": "46",
+            "AU": "47",
+            "AV": "48",
+            "AW": "49",
+            "AX": "50",
+            "AY": "51",
+            "AZ": "52",
+            "BA": "53",
+            "BB": "54",
+            "BC": "55",
+            "BD": "56",
+            "BE": "57",
+            "BF": "58",
+            "BG": "59",
+            "BH": "60",
+            "BI": "61",
+            "BJ": "62",
+            "BL": "64",
+            "BM": "65",
+            "BN": "66",
+            "BO": "67",
+            "BP": "68",
+            "BQ": "69",
+            "BR": "70",
+            "BS": "71",
+            "BT": "72",
+            "BU": "73",
+            "BV": "74",
+            "BW": "75",
+            "BX": "76",
+            "BY": "77",
+            "BZ": "78",
+            "CA": "79",
+            "CB": "80",
+            "CC": "81",
+            "CD": "82",
+            "CE": "83",
+            "CF": "84",
+            "CG": "85",
+            "CH": "86",
+            "CI": "87",
+            "CJ": "88",
+            "CK": "89",
+            "CL": "90",
+            "CM": "91",
+            "CN": "92",
+            "CO": "93"
+          },
+          "formulas": {}
+        },
+        {
+          "row": 5,
+          "values": {
+            "A": "ავთანდილ ჯავახაძე",
+            "B": "53001017454",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "11300",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B2",
+            "B": "ტარიფები!A2",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!C$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A5)"
+          }
+        }
+      ],
+      "lastRows": [
+        {
+          "row": 94,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B91",
+            "B": "ტარიფები!A91",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!Q:Q,'ტაბელის ჟურნალი.'!E:E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!F:F,'ჯამური ხელფასი'!C$1,'ტაბელის ჟურნალი.'!G:G,'ჯამური ხელფასი'!A94)",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A94)"
+          }
+        },
+        {
+          "row": 95,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B92",
+            "B": "ტარიფები!A92",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!Q:Q,'ტაბელის ჟურნალი.'!E:E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!F:F,'ჯამური ხელფასი'!C$1,'ტაბელის ჟურნალი.'!G:G,'ჯამური ხელფასი'!A95)",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A95)"
+          }
+        },
+        {
+          "row": 96,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B93",
+            "B": "ტარიფები!A93",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!Q:Q,'ტაბელის ჟურნალი.'!E:E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!F:F,'ჯამური ხელფასი'!C$1,'ტაბელის ჟურნალი.'!G:G,'ჯამური ხელფასი'!A96)",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A96)"
+          }
+        },
+        {
+          "row": 97,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B94",
+            "B": "ტარიფები!A94",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!Q:Q,'ტაბელის ჟურნალი.'!E:E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!F:F,'ჯამური ხელფასი'!C$1,'ტაბელის ჟურნალი.'!G:G,'ჯამური ხელფასი'!A97)",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A97)"
+          }
+        },
+        {
+          "row": 98,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B95",
+            "B": "ტარიფები!A95",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!Q:Q,'ტაბელის ჟურნალი.'!E:E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!F:F,'ჯამური ხელფასი'!C$1,'ტაბელის ჟურნალი.'!G:G,'ჯამური ხელფასი'!A98)",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი'!$A98)"
+          }
+        }
+      ],
+      "autoFilter": "A4:CE98",
+      "filterDetails": [],
+      "errors": []
+    },
+    "ჯამური ხელფასი აგროსილი": {
+      "headerRows": [
+        {
+          "row": 1,
+          "values": {
+            "A": "სახელი",
+            "B": "2025",
+            "C": "იანვარი",
+            "H": "თებერვალი",
+            "M": "მარტი",
+            "R": "აპრილი",
+            "W": "მაისი",
+            "AB": "ივნისი",
+            "AG": "ივლისი",
+            "AL": "აგვისტო",
+            "AQ": "სექტემბერი",
+            "AV": "ოქტომბერი",
+            "BA": "ნოემბერი",
+            "BF": "დეკემბერი",
+            "BK": "2026",
+            "BL": "იანვარი",
+            "BQ": "თებერვალი",
+            "BV": "მარტი",
+            "CA": "აპრილი",
+            "CF": "მაისი",
+            "CK": "ივნისი",
+            "CP": "ივლისი"
+          },
+          "formulas": {}
+        },
+        {
+          "row": 2,
+          "values": {
+            "C": "ხელფასი",
+            "D": "გამომუშავება",
+            "E": "დაზღვევა",
+            "F": "კვება ",
+            "G": "ბონუსი",
+            "H": "ხელფასი",
+            "I": "გამომუშავება",
+            "J": "დაზღვევა",
+            "K": "კვება ",
+            "L": "ბონუსი",
+            "M": "ხელფასი",
+            "N": "გამომუშავება",
+            "O": "დაზღვევა",
+            "P": "კვება ",
+            "Q": "ბონუსი",
+            "R": "ხელფასი",
+            "S": "გამომუშავება",
+            "T": "დაზღვევა",
+            "U": "კვება ",
+            "V": "ბონუსი",
+            "W": "ხელფასი",
+            "X": "გამომუშავება",
+            "Y": "დაზღვევა",
+            "Z": "კვება ",
+            "AA": "ბონუსი",
+            "AB": "ხელფასი",
+            "AC": "გამომუშავება",
+            "AD": "დაზღვევა",
+            "AE": "კვება ",
+            "AF": "ბონუსი",
+            "AG": "ხელფასი",
+            "AH": "გამომუშავება",
+            "AI": "დაზღვევა",
+            "AJ": "კვება ",
+            "AK": "ბონუსი",
+            "AL": "ხელფასი",
+            "AM": "გამომუშავება",
+            "AN": "დაზღვევა",
+            "AO": "კვება ",
+            "AP": "ბონუსი",
+            "AQ": "ხელფასი",
+            "AR": "გამომუშავება",
+            "AS": "დაზღვევა",
+            "AT": "კვება ",
+            "AU": "ბონუსი",
+            "AV": "ხელფასი",
+            "AW": "გამომუშავება",
+            "AX": "დაზღვევა",
+            "AY": "კვება ",
+            "AZ": "ბონუსი",
+            "BA": "ხელფასი",
+            "BB": "გამომუშავება",
+            "BC": "დაზღვევა",
+            "BD": "კვება ",
+            "BE": "ბონუსი",
+            "BF": "ხელფასი",
+            "BG": "გამომუშავება",
+            "BH": "დაზღვევა",
+            "BI": "კვება ",
+            "BJ": "ბონუსი",
+            "BL": "ხელფასი",
+            "BM": "გამომუშავება",
+            "BN": "დაზღვევა",
+            "BO": "კვება ",
+            "BP": "ბონუსი",
+            "BQ": "ხელფასი",
+            "BR": "გამომუშავება",
+            "BS": "დაზღვევა",
+            "BT": "კვება ",
+            "BU": "ბონუსი",
+            "BV": "ხელფასი",
+            "BW": "გამომუშავება",
+            "BX": "დაზღვევა",
+            "BY": "კვება ",
+            "BZ": "ბონუსი",
+            "CA": "ხელფასი",
+            "CB": "გამომუშავება",
+            "CC": "დაზღვევა",
+            "CD": "კვება ",
+            "CE": "ბონუსი",
+            "CF": "ხელფასი",
+            "CG": "გამომუშავება",
+            "CH": "დაზღვევა",
+            "CI": "კვება ",
+            "CJ": "ბონუსი",
+            "CK": "ხელფასი",
+            "CL": "გამომუშავება",
+            "CM": "დაზღვევა",
+            "CN": "კვება ",
+            "CO": "ბონუსი",
+            "CP": "ხელფასი",
+            "CQ": "გამომუშავება",
+            "CR": "დაზღვევა",
+            "CS": "კვება ",
+            "CT": "ბონუსი"
+          },
+          "formulas": {}
+        },
+        {
+          "row": 3,
+          "values": {
+            "C": "0",
+            "D": "30768.283125000002",
+            "E": "0",
+            "F": "0",
+            "G": "0",
+            "H": "0",
+            "I": "28398.783524999999",
+            "J": "0",
+            "K": "0",
+            "L": "0",
+            "M": "0",
+            "N": "36274.361413749997",
+            "O": "0",
+            "P": "0",
+            "Q": "0",
+            "R": "0",
+            "S": "41938.664324999998",
+            "T": "0",
+            "U": "0",
+            "V": "0",
+            "W": "0",
+            "X": "41108.539894999994",
+            "Y": "0",
+            "Z": "0",
+            "AA": "0",
+            "AB": "0",
+            "AC": "35238.996337500001",
+            "AD": "0",
+            "AE": "0",
+            "AF": "0",
+            "AG": "0",
+            "AH": "40209.630312499998",
+            "AI": "0",
+            "AJ": "0",
+            "AK": "0",
+            "AL": "0",
+            "AM": "30470.986250000002",
+            "AN": "0",
+            "AO": "0",
+            "AP": "0",
+            "AQ": "0",
+            "AR": "45544.799200000001",
+            "AS": "0",
+            "AT": "0",
+            "AU": "0",
+            "AV": "0",
+            "AW": "52698.67854375",
+            "AX": "0",
+            "AY": "0",
+            "AZ": "0",
+            "BA": "0",
+            "BB": "47839.675131249998",
+            "BC": "0",
+            "BD": "0",
+            "BE": "0",
+            "BF": "0",
+            "BG": "47739.525624999995",
+            "BH": "0",
+            "BI": "0",
+            "BJ": "0",
+            "BL": "0",
+            "BM": "49673.234568749998",
+            "BN": "0",
+            "BO": "0",
+            "BP": "0",
+            "BQ": "0",
+            "BR": "35870.50443975893",
+            "BS": "0",
+            "BT": "0",
+            "BU": "0",
+            "BV": "0",
+            "BW": "46724.369550000003",
+            "BX": "0",
+            "BY": "0",
+            "BZ": "0",
+            "CA": "0",
+            "CB": "39825.629774999994",
+            "CC": "0",
+            "CD": "0",
+            "CE": "0",
+            "CF": "0",
+            "CG": "50469.741475000003",
+            "CH": "0",
+            "CI": "0",
+            "CJ": "0",
+            "CK": "0",
+            "CL": "0",
+            "CM": "0",
+            "CN": "0",
+            "CO": "0",
+            "CP": "0",
+            "CQ": "0",
+            "CR": "0",
+            "CS": "0",
+            "CT": "0"
+          },
+          "formulas": {
+            "C": "SUM(C5:C1011)",
+            "R": "SUM(R5:R1011)",
+            "AB": "SUM(AB5:AB1011)",
+            "AG": "SUM(AG5:AG1011)",
+            "AV": "SUM(AV5:AV1011)",
+            "BL": "SUM(BL5:BL1011)",
+            "BQ": "SUM(BQ5:BQ1011)",
+            "CK": "SUM(CK5:CK1011)"
+          }
+        },
+        {
+          "row": 4,
+          "values": {
+            "A": "0",
+            "B": "1",
+            "C": "3",
+            "D": "4",
+            "E": "5",
+            "F": "6",
+            "G": "7",
+            "H": "8",
+            "I": "9",
+            "J": "10",
+            "K": "11",
+            "L": "12",
+            "M": "13",
+            "N": "14",
+            "O": "15",
+            "P": "16",
+            "Q": "17",
+            "R": "18",
+            "S": "19",
+            "T": "20",
+            "U": "21",
+            "V": "22",
+            "W": "23",
+            "X": "24",
+            "Y": "25",
+            "Z": "26",
+            "AA": "27",
+            "AB": "28",
+            "AC": "29",
+            "AD": "30",
+            "AE": "31",
+            "AF": "32",
+            "AG": "33",
+            "AH": "34",
+            "AI": "35",
+            "AJ": "36",
+            "AK": "37",
+            "AL": "38",
+            "AM": "39",
+            "AN": "40",
+            "AO": "41",
+            "AP": "42",
+            "AQ": "43",
+            "AR": "44",
+            "AS": "45",
+            "AT": "46",
+            "AU": "47",
+            "AV": "48",
+            "AW": "49",
+            "AX": "50",
+            "AY": "51",
+            "AZ": "52",
+            "BA": "53",
+            "BB": "54",
+            "BC": "55",
+            "BD": "56",
+            "BE": "57",
+            "BF": "58",
+            "BG": "59",
+            "BH": "60",
+            "BI": "61",
+            "BJ": "62",
+            "BL": "58",
+            "BM": "59",
+            "BN": "60",
+            "BO": "61",
+            "BP": "62",
+            "BQ": "63",
+            "BR": "64",
+            "BS": "65",
+            "BT": "66",
+            "BU": "67",
+            "BV": "68",
+            "BW": "69",
+            "BX": "70",
+            "BY": "71",
+            "BZ": "72",
+            "CA": "73",
+            "CB": "74",
+            "CC": "75",
+            "CD": "76",
+            "CE": "77",
+            "CF": "78",
+            "CG": "79",
+            "CH": "80",
+            "CI": "81",
+            "CJ": "82",
+            "CK": "83",
+            "CL": "84",
+            "CM": "85",
+            "CN": "86",
+            "CO": "87",
+            "CP": "88",
+            "CQ": "89",
+            "CR": "90",
+            "CS": "91",
+            "CT": "92"
+          },
+          "formulas": {}
+        },
+        {
+          "row": 5,
+          "values": {
+            "A": "ავთანდილ ჯავახაძე",
+            "B": "53001017454",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "14125",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0",
+            "CQ": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B2",
+            "B": "ტარიფები!A2",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!C$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8",
+            "CQ": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CP$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A5)/0.8"
+          }
+        }
+      ],
+      "lastRows": [
+        {
+          "row": 94,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0",
+            "CQ": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B91",
+            "B": "ტარიფები!A91",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!C$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8",
+            "CQ": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CP$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A94)/0.8"
+          }
+        },
+        {
+          "row": 95,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0",
+            "CQ": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B92",
+            "B": "ტარიფები!A92",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!C$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8",
+            "CQ": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CP$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A95)/0.8"
+          }
+        },
+        {
+          "row": 96,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0",
+            "CQ": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B93",
+            "B": "ტარიფები!A93",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!C$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8",
+            "CQ": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CP$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A96)/0.8"
+          }
+        },
+        {
+          "row": 97,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0",
+            "CQ": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B94",
+            "B": "ტარიფები!A94",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!C$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8",
+            "CQ": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CP$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A97)/0.8"
+          }
+        },
+        {
+          "row": 98,
+          "values": {
+            "A": "0",
+            "B": "0",
+            "D": "0",
+            "I": "0",
+            "N": "0",
+            "S": "0",
+            "X": "0",
+            "AC": "0",
+            "AH": "0",
+            "AM": "0",
+            "AR": "0",
+            "AW": "0",
+            "BB": "0",
+            "BG": "0",
+            "BM": "0",
+            "BR": "0",
+            "BW": "0",
+            "CB": "0",
+            "CG": "0",
+            "CL": "0",
+            "CQ": "0"
+          },
+          "formulas": {
+            "A": "ტარიფები!B95",
+            "B": "ტარიფები!A95",
+            "D": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!C$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "I": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!H$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "N": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!M$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "S": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!R$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "X": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!W$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "AC": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AB$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "AH": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AG$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "AM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "AR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "AW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!AV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "BB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "BG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,'ჯამური ხელფასი აგროსილი'!$B$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "BM": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BL$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "BR": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BQ$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "BW": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!BV$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "CB": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CA$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "CG": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CF$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "CL": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CK$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8",
+            "CQ": "SUMIFS('ტაბელის ჟურნალი.'!$Q:$Q,'ტაბელის ჟურნალი.'!$E:$E,$BK$1,'ტაბელის ჟურნალი.'!$F:$F,'ჯამური ხელფასი აგროსილი'!CP$1,'ტაბელის ჟურნალი.'!$G:$G,'ჯამური ხელფასი აგროსილი'!$A98)/0.8"
+          }
+        }
+      ],
+      "autoFilter": "A4:AU98",
+      "filterDetails": [],
+      "errors": []
+    }
+  },
+  "errorsBySheet": {
+    "ტაბელის ჟურნალი.": [
+      {
+        "cell": "C4324",
+        "error": "#N/A",
+        "formula": "E4324&VLOOKUP(F4324,HIDE!A:B,2,0)&VLOOKUP('ტაბელის ჟურნალი.'!G4324,'ჯამური ხელფასი'!A:B,2,0)&B4324"
+      },
+      {
+        "cell": "C4325",
+        "error": "#N/A",
+        "formula": "E4325&VLOOKUP(F4325,HIDE!A:B,2,0)&VLOOKUP('ტაბელის ჟურნალი.'!G4325,'ჯამური ხელფასი'!A:B,2,0)&B4325"
+      }
+    ]
+  }
+}

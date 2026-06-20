@@ -1,0 +1,2509 @@
+{
+  "source_file": "ORDER FORM  - F- PD -03A-02.xlsx",
+  "source_sheet": "მზა პრდქ. მონაცემები.",
+  "counts": {
+    "unit": 3,
+    "stone": 241,
+    "thickness": 34,
+    "color": 13,
+    "surface": 21
+  },
+  "items": [
+    {
+      "group_key": "unit",
+      "code": "M3",
+      "name": "კუბ.მ",
+      "description": "მ3",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 3
+    },
+    {
+      "group_key": "unit",
+      "code": "M2",
+      "name": "კვ.მ",
+      "description": "მ2 სლები, ფილა",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 4
+    },
+    {
+      "group_key": "unit",
+      "code": "CA",
+      "name": "ცალი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 5
+    },
+    {
+      "group_key": "stone",
+      "code": "AN",
+      "name": "ANDESITE-ანდეზიტი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 4
+    },
+    {
+      "group_key": "stone",
+      "code": "BS",
+      "name": "BASALT-ბაზალტი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 5
+    },
+    {
+      "group_key": "stone",
+      "code": "DC",
+      "name": "DACITE-დაციტი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 6
+    },
+    {
+      "group_key": "stone",
+      "code": "DB",
+      "name": "DIABASE-დიაბაზი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 7
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/AVR",
+      "name": "GRANITE-AMARELO VILA REAL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 8
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BD",
+      "name": "GRANITE-BIANCO DELICATUS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 9
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/GMD",
+      "name": "GRANITE-GRIS MONDARIZ DARK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 10
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/GML",
+      "name": "GRANITE-GRIS MONDARIZ LIGHT",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 11
+    },
+    {
+      "group_key": "stone",
+      "code": "CR/MA",
+      "name": "GRANITE-MATRIX",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 12
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/MB",
+      "name": "GRANITE-MEDIUM BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 13
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/ME",
+      "name": "GRANITE-METALICUS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 14
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/NA",
+      "name": "GRANITE-NAMIB GREEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 15
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/PS",
+      "name": "GRANITE-PEDRAS SALGADAS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 16
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/RP",
+      "name": "GRANITE-ROSSE PORINO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 17
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/RPD",
+      "name": "GRANITE-ROSSE PORINO DARK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 18
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/VBC",
+      "name": "GRANITE-VOLGA BLUE CLASSIC",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 19
+    },
+    {
+      "group_key": "stone",
+      "code": "GR",
+      "name": "GRANITE-გრანიტი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 20
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/AB",
+      "name": "LIMESTONE-ATLANTIC BLUE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 21
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/CL",
+      "name": "LIMESTONE-CREMA LUNA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 22
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/MC",
+      "name": "LIMESTONE-MOCA CREAMA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 23
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/ML",
+      "name": "LIMESTONE-MOLEANOS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 24
+    },
+    {
+      "group_key": "stone",
+      "code": "LI",
+      "name": "LIMESTONE-კირქვა",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 25
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RO",
+      "name": "MARBLE -ROSO PORINO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 26
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/AL",
+      "name": "MARBLE-ALIVERI",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 27
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/AB",
+      "name": "MARBLE-APPLE BEIGE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 28
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/AR",
+      "name": "MARBLE-ARABESCATO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 29
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/AC",
+      "name": "MARBLE-ARABESCATO COMMERCIALE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 30
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/AE",
+      "name": "MARBLE-ARABESCATO EXTRA BOOKMATCH",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 31
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BN",
+      "name": "MARBLE-BARDIGLIO NUVOLATO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 32
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BC",
+      "name": "MARBLE-BIANCO CARRARA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 33
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BV",
+      "name": "MARBLE-BIANCO VENATINO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 34
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BVG",
+      "name": "MARBLE-BIANCO VENATO GIOIA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 35
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BG",
+      "name": "MARBLE-BLACK AND GOLD",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 36
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BSN",
+      "name": "MARBLE-BLUE SAN NICOLA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 37
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BF",
+      "name": "MARBLE-BOTTICINO FIORITO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 38
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CA",
+      "name": "MARBLE-CALACATTA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 39
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CI",
+      "name": "MARBLE-CIPOLINO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 40
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CG",
+      "name": "MARBLE-COURTAUD GREY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 41
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CR",
+      "name": "MARBLE-CREMA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 42
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/DR",
+      "name": "MARBLE-DRY ROSE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 43
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ED",
+      "name": "MARBLE-EMPERADOR DARK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 44
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/EL",
+      "name": "MARBLE-EMPERADOR LIGHT",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 45
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ERA",
+      "name": "MARBLE-ERAMOSA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 46
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/EC",
+      "name": "MARBLE-ESTREMOZ CALACATA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 47
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/EP",
+      "name": "MARBLE-ESTREMOZ POLIDO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 48
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ER",
+      "name": "MARBLE-ESTREMOZ ROSA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 49
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/EB",
+      "name": "MARBLE-EXOTIC BLUE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 50
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/GM",
+      "name": "MARBLE-GOLDEN MYTHRA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 51
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/GB",
+      "name": "MARBLE-GRANVILLE BEIGE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 52
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/LA",
+      "name": "MARBLE-LAGOA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 53
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ME",
+      "name": "MARBLE-MARMARA EQUATOR",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 54
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/NM",
+      "name": "MARBLE-NEGRO MARQUINA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 55
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/DO",
+      "name": "MARBLE-OLIVE DARK",
+      "description": "MARBLE-DARK OLIVE",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 56
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PG",
+      "name": "MARBLE-PIETRA GRAY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 57
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PGD",
+      "name": "MARBLE-PIETRA GRAY DARK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 58
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PL",
+      "name": "MARBLE-PINK LASA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 59
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PA",
+      "name": "MARBLE-PIRGON EBRU ARABESQUE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 60
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PF",
+      "name": "MARBLE-PORTO FIORITO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 61
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RF",
+      "name": "MARBLE-RED FOSSIL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 62
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RE",
+      "name": "MARBLE-REVOLUTION",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 63
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RU",
+      "name": "MARBLE-RUIVINA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 64
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SA",
+      "name": "MARBLE-SALIATI",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 65
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SG",
+      "name": "MARBLE-SAVANA GREY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 66
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SP",
+      "name": "MARBLE-SPERAW",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 67
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SLA",
+      "name": "MARBLE-ST. LOURANT AMACIADA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 68
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SB",
+      "name": "MARBLE-STATUARIETTO BOOKMATCH",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 69
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SVB",
+      "name": "MARBLE-STATUARIETTO VENATINO BOOKMATCH",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 70
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/VC",
+      "name": "MARBLE-VENATO CARRARA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 71
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/WO",
+      "name": "MARBLE-WOODSTONE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 72
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/YSL",
+      "name": "MARBLE-YVES SAINT LAURENT",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 73
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ZE",
+      "name": "MARBLE-ZEBRINO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 74
+    },
+    {
+      "group_key": "stone",
+      "code": "MA",
+      "name": "MARBLE-მარმარილო",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 75
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/AF",
+      "name": "TERRAZZO-AFRICA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 76
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/AG",
+      "name": "TERRAZZO-AFRICA GRANDE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 77
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/AL",
+      "name": "TERRAZZO-ALGARVE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 78
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/EN",
+      "name": "TERRAZZO-ENCARNADO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 79
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/IM",
+      "name": "TERRAZZO-IMPERADOR",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 80
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/PI",
+      "name": "TERRAZZO-PIANO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 81
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/RAG",
+      "name": "TERRAZZO-REVO ASTORIA GREIGE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 82
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/SG",
+      "name": "TERRAZZO-STORM GRAY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 83
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/WH",
+      "name": "TERRAZZO-WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 84
+    },
+    {
+      "group_key": "stone",
+      "code": "TE",
+      "name": "TERRAZZO-მერაცო",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 85
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/AL",
+      "name": "ONYX-ALABASTER",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 86
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/BL",
+      "name": "ONYX-BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 87
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/FA",
+      "name": "ONYX-FANTASTICO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 88
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/GR",
+      "name": "ONYX-GREEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 89
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/MI",
+      "name": "ONYX-MIELE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 90
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/OW",
+      "name": "ONYX-ONICE WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 91
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/PI",
+      "name": "ONYX-PINK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 92
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/RA",
+      "name": "ONYX-RAINBOW",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 93
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/SI",
+      "name": "ONYX-SILVER",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 94
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/VI",
+      "name": "ONYX-VIOLETTE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 95
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/WH",
+      "name": "ONYX-WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 96
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/YE",
+      "name": "ONYX-YELLOW",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 97
+    },
+    {
+      "group_key": "stone",
+      "code": "ON",
+      "name": "ONYX-ონიქსი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 98
+    },
+    {
+      "group_key": "stone",
+      "code": "SI/RR",
+      "name": "SILESTONE-ROYAL REEF",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 99
+    },
+    {
+      "group_key": "stone",
+      "code": "SL",
+      "name": "SILESTONE-საილსთოუნი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 100
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/CR",
+      "name": "TRAVERTINE-CREAM",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 101
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/DE",
+      "name": "TRAVERTINE-DENIZLI",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 102
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/NW",
+      "name": "TRAVERTINE-NIWALA WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 103
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/RE",
+      "name": "TRAVERTINE-RED",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 104
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/SI",
+      "name": "TRAVERTINE-SILVER",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 105
+    },
+    {
+      "group_key": "stone",
+      "code": "TR",
+      "name": "TRAVERTINI-ტრავერტინი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 106
+    },
+    {
+      "group_key": "stone",
+      "code": "TF",
+      "name": "TUFF-ტუფი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 107
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/WH",
+      "name": "MARBLE-WHITE K.P",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 108
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/FG",
+      "name": "GRANITE-FJ GREY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 109
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/NO",
+      "name": "TRAVERTINE-NOCHE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 110
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/TB",
+      "name": "GRANITE-TOWN BROWN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 111
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BA",
+      "name": "GRANITE-BLACK ABSOLUTO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 112
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BP",
+      "name": "GRANITE-BLUE PEARL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 113
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/CJ",
+      "name": "GRANITE-COLOMBO JUPRANA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 114
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/FW",
+      "name": "GRANITE-FRENCH WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 115
+    },
+    {
+      "group_key": "stone",
+      "code": "SL/JB",
+      "name": "SLATE-JAK BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 116
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RDR",
+      "name": "MARBLE-ROSA DEL REY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 117
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ERB",
+      "name": "MARBLE-ESTREMOZ ROSA BOOKMATCH",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 118
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/SH",
+      "name": "TRAVERTINI-ტრავერტინი შირიმი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 119
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/RS",
+      "name": "TRAVERTINE-ROSE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 120
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/FB",
+      "name": "LIMESTONE-FIG BLU",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 121
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ALP",
+      "name": "MARBLE-ALPININA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 122
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/VI",
+      "name": "LIMESTONE-VIDRACO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 123
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RD",
+      "name": "MARBLE-RED FIRE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 124
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/GR",
+      "name": "MARBLE-GREEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 125
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/FG",
+      "name": "MARBLE-FOREST GREEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 126
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/RPI",
+      "name": "GRANITE-ROSSE PINK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 127
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/AN",
+      "name": "LIMESTONE- კირქვა ანანური",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 128
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/GG",
+      "name": "MARBLE-GOLDEN GALEXY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 129
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/YE",
+      "name": "TRAVERTINI-YELLOW",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 130
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SIG",
+      "name": "MARBLE-SILVER GREY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 131
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CB",
+      "name": "MARBLE-CASTANO BROWN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 132
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SV",
+      "name": "MARBLE-SIVEC",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 133
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/NF",
+      "name": "GRANITE-NATANZ FLEM",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 134
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/MA",
+      "name": "LIMESTONE-MOLEANOS AZUL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 135
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SE",
+      "name": "MARBLE-SEASON",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 136
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PDT",
+      "name": "MARBLE PELE DE TIGRE",
+      "description": "MARBLE-PELE DE TIGRE",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 137
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/VV",
+      "name": "MARBLE-VERDE VIANA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 138
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/CI",
+      "name": "GRANITE-CINZENTO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 139
+    },
+    {
+      "group_key": "stone",
+      "code": "TR/TE",
+      "name": "TRAVERTINI-TERAONIX",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 140
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/VB",
+      "name": "TERRAZZO-VERDE BRAGANSA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 141
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/BO",
+      "name": "MARBLE-BRECCIA ONICIATA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 142
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/GS",
+      "name": "MARBLE-GRIGIO SIENA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 143
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SH",
+      "name": "MARBLE-SHAHYADI",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 144
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/LB",
+      "name": "MARBLE-LAIBID",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 145
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/MA",
+      "name": "MARBLE-MARSHAL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 146
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PR",
+      "name": "MARBLE-PINK ROZZ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 147
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/EM",
+      "name": "MARBLE-EMPERADOR",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 148
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SVE",
+      "name": "MARBLE-SATUARIO VENATINO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 149
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/PCR",
+      "name": "MARBLE-PALISSANDRO CLASSICO RIGATO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 150
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CM",
+      "name": "MARBLE-CREMA MARFIL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 151
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/MW",
+      "name": "MARBLE-MERCURU WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 152
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/QZ",
+      "name": "QUARTZITE-QUARTZITO ZEBRO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 153
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/NB",
+      "name": "GRANITE-NEVADA BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 154
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/SN",
+      "name": "GRANITE-SIERRA NEVADA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 155
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BB",
+      "name": "GRANITE-BRAZILIAN BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 156
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BL",
+      "name": "GRANITE-BLUE LAGOON",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 157
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/VO",
+      "name": "QUARTZITE-VOLUPIA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 158
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/WS",
+      "name": "QUARTZITE-WILD SEA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 159
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/XR",
+      "name": "QUARTZITE-XANGO RED",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 160
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/AD",
+      "name": "QUARTZITE-ADAMANTTIUM",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 161
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/YF",
+      "name": "QUARTZITE-YOSEMITE FALLS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 162
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/IB",
+      "name": "QUARTZITE-IMPERIAL BLUE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 163
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/CR",
+      "name": "QUARTZITE-CRISTALLO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 164
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/VE",
+      "name": "QUARTZITE-VESUVIO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 165
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/DC",
+      "name": "MARBLE-DOLOMITC CARATA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 166
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/WB",
+      "name": "GRANITE-WHITE BLAZE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 167
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BH",
+      "name": "GRANITE-BAHAMAS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 168
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/SP",
+      "name": "GRANITE-SPLENDOR",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 169
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BSJ",
+      "name": "GRANITE-BLACK SAO JOAO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 170
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/WI",
+      "name": "GRANITE-WINTERWOOD",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 171
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/MO",
+      "name": "QUARTZITE-MONTBLANC",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 172
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BT",
+      "name": "GRANITE-BLACK TAUROS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 173
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/KO",
+      "name": "GRANITE-KOUROS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 174
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BG",
+      "name": "GRANITE-BLACK GALEXY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 175
+    },
+    {
+      "group_key": "stone",
+      "code": "MOZ/WP",
+      "name": "MOZAIK-WELL AND POOL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 176
+    },
+    {
+      "group_key": "stone",
+      "code": "MOZ/VE",
+      "name": "MOZAIK-VENEZIANO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 177
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RUE",
+      "name": "MARBLE-RUIVINA ESCURO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 178
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ES",
+      "name": "MARBLE-ESTREMOZ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 179
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/SI",
+      "name": "GRANITE-SIENITO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 180
+    },
+    {
+      "group_key": "stone",
+      "code": "SL/DG",
+      "name": "SLATE-DEOLI GREEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 181
+    },
+    {
+      "group_key": "stone",
+      "code": "SL/DR",
+      "name": "SLATE-DEOLI GREY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 182
+    },
+    {
+      "group_key": "stone",
+      "code": "SL/DB",
+      "name": "SLATE-DEOLI BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 183
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/BR",
+      "name": "ONYX-BROWN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 184
+    },
+    {
+      "group_key": "stone",
+      "code": "ON/RO",
+      "name": "ONYX-BLACK ROZE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 185
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CRI",
+      "name": "MARBLE-CRISTAL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 186
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ROZ",
+      "name": "MARBLE-ROZE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 187
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/FI",
+      "name": "MARBLE-FIROZE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 188
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/RAU",
+      "name": "MARBLE-ROSA AURORA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 189
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/MI",
+      "name": "MARBLE-MICHELANGELO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 190
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/MB",
+      "name": "MARBLE-MARBLE BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 191
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SPB",
+      "name": "MARBLE-SPIDER BROWN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 192
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/HA",
+      "name": "MARBLE-HAMMERED",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 193
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ZC",
+      "name": "MARBLE-ZEBRINO CRYSTAL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 194
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/TV",
+      "name": "MARBLE-THASSOS VEIN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 195
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/TG",
+      "name": "MARBLE-THASSOS GOLDEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 196
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/VG",
+      "name": "MARBLE-VERIA GREEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 197
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/STG",
+      "name": "MARBLE-STRIATO GOLDEN",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 198
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/FU",
+      "name": "MARBLE-FUSION",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 199
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/LAI",
+      "name": "MARBLE-LAIS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 200
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/VO",
+      "name": "MARBLE-VOLAKAS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 201
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/VOG",
+      "name": "MARBLE-VOLAKAS GOLD",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 202
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/VI",
+      "name": "MARBLE-VICTORY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 203
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/DL",
+      "name": "MARBLE-DOLIT",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 204
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/AL",
+      "name": "GRANITE-ANGOLA LABRADOR",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 205
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/AB",
+      "name": "GRANITE-AZUL BRAZIL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 206
+    },
+    {
+      "group_key": "stone",
+      "code": "TE/BE",
+      "name": "TERRAZZO - BRONCO ESTREMOZ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 207
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/AT",
+      "name": "QUARTZITE-ATACAMA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 208
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/AU",
+      "name": "QUARTZITE-AURORA GOLD",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 209
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/AN",
+      "name": "GRANITE-ANTARCTIC",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 210
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/WO",
+      "name": "QUARTZITE-WOOD",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 211
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/PC",
+      "name": "QUARTZITE-PERLA CLASSIC",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 212
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/MF",
+      "name": "QUARTZITE-MACAUBAS FANTASY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 213
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/SA",
+      "name": "LIMESTONE-SANDALO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 214
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ST",
+      "name": "MARBLE-SALIET",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 215
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/HD",
+      "name": "MARBLE-HEMARUS DIAGONAL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 216
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/TW",
+      "name": "MARBLE-TOPOLIDIS WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 217
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/FA",
+      "name": "MARBLE-FATIMA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 218
+    },
+    {
+      "group_key": "stone",
+      "code": "LI/LO",
+      "name": "LIMESTONE-LORO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 219
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/RD",
+      "name": "GRANITE-RED",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 220
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/MK",
+      "name": "MARBLE-MAKOU",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 221
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/ABR",
+      "name": "MARBLE-ABRANGI",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 222
+    },
+    {
+      "group_key": "stone",
+      "code": "MOZ/AV",
+      "name": "MOZAIK-AVIO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 223
+    },
+    {
+      "group_key": "stone",
+      "code": "MOZ/BT",
+      "name": "MOZAIK-BIANCO TELA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 224
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/MO",
+      "name": "MARBLE-MONTBLANC",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 225
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/VL",
+      "name": "GRANITE-VIA LACTEA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 226
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/BIA",
+      "name": "GRANITE-BIANCO ANTICO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 227
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/CF",
+      "name": "QUARTZITE-CARIBEAN FANTASY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 228
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/AM",
+      "name": "QUARTZITE-AZUL MACAUBAS",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 229
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/AV",
+      "name": "QUARTZITE-AZUL VITORIA",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 230
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/MA",
+      "name": "QUARTZITE-MADERATO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 231
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SOG",
+      "name": "MARBLE-SOAPSTONE GREY",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 232
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/CB",
+      "name": "QUARTZITE-CRYSTALITE BLUE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 233
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/CW",
+      "name": "QUARTZITE-CRYSTAL WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 234
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/EW",
+      "name": "QUARTZITE-EXTREME WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 235
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/PA",
+      "name": "QUARTZITE-PALOMINO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 236
+    },
+    {
+      "group_key": "stone",
+      "code": "GR/SG",
+      "name": "GRANITE-SPLENDOR GOLD",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 237
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/AI",
+      "name": "QUARTZITE-AZUL IMPERIAL",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 238
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/SW",
+      "name": "MARBLE-SHADOW WHITE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 239
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/AZ",
+      "name": "QUARTZITE-AZULI",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 240
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CBL",
+      "name": "MARBLE-CRYSTALITE BLUE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 241
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/CIN",
+      "name": "MARBLE-CINTILANTE",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 242
+    },
+    {
+      "group_key": "stone",
+      "code": "QR/SH",
+      "name": "QUARTZITE-SOHO",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 243
+    },
+    {
+      "group_key": "stone",
+      "code": "MA/DB",
+      "name": "MARBLE-DARK BLACK",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 244
+    },
+    {
+      "group_key": "thickness",
+      "code": "01",
+      "name": "1 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 3
+    },
+    {
+      "group_key": "thickness",
+      "code": "02",
+      "name": "2 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 4
+    },
+    {
+      "group_key": "thickness",
+      "code": "03",
+      "name": "3 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 5
+    },
+    {
+      "group_key": "thickness",
+      "code": "04",
+      "name": "4 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 6
+    },
+    {
+      "group_key": "thickness",
+      "code": "05",
+      "name": "5 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 7
+    },
+    {
+      "group_key": "thickness",
+      "code": "06",
+      "name": "6 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 8
+    },
+    {
+      "group_key": "thickness",
+      "code": "07",
+      "name": "7 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 9
+    },
+    {
+      "group_key": "thickness",
+      "code": "08",
+      "name": "8 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 10
+    },
+    {
+      "group_key": "thickness",
+      "code": "09",
+      "name": "9 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 11
+    },
+    {
+      "group_key": "thickness",
+      "code": "10",
+      "name": "10 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 12
+    },
+    {
+      "group_key": "thickness",
+      "code": "011",
+      "name": "1.1 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 13
+    },
+    {
+      "group_key": "thickness",
+      "code": "012",
+      "name": "1.2 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 14
+    },
+    {
+      "group_key": "thickness",
+      "code": "013",
+      "name": "1.3 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 15
+    },
+    {
+      "group_key": "thickness",
+      "code": "014",
+      "name": "1.4 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 16
+    },
+    {
+      "group_key": "thickness",
+      "code": "015",
+      "name": "1.5 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 17
+    },
+    {
+      "group_key": "thickness",
+      "code": "017",
+      "name": "1.7 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 18
+    },
+    {
+      "group_key": "thickness",
+      "code": "018",
+      "name": "1.8 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 19
+    },
+    {
+      "group_key": "thickness",
+      "code": "019",
+      "name": "1.9 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 20
+    },
+    {
+      "group_key": "thickness",
+      "code": "021",
+      "name": "2.1 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 21
+    },
+    {
+      "group_key": "thickness",
+      "code": "022",
+      "name": "2.2 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 22
+    },
+    {
+      "group_key": "thickness",
+      "code": "025",
+      "name": "2.5 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 23
+    },
+    {
+      "group_key": "thickness",
+      "code": "035",
+      "name": "3.5 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 24
+    },
+    {
+      "group_key": "thickness",
+      "code": "11",
+      "name": "11 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 25
+    },
+    {
+      "group_key": "thickness",
+      "code": "12",
+      "name": "12 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 26
+    },
+    {
+      "group_key": "thickness",
+      "code": "13",
+      "name": "13 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 27
+    },
+    {
+      "group_key": "thickness",
+      "code": "14",
+      "name": "14 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 28
+    },
+    {
+      "group_key": "thickness",
+      "code": "15",
+      "name": "15 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 29
+    },
+    {
+      "group_key": "thickness",
+      "code": "16",
+      "name": "16 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 30
+    },
+    {
+      "group_key": "thickness",
+      "code": "17",
+      "name": "17 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 31
+    },
+    {
+      "group_key": "thickness",
+      "code": "18",
+      "name": "18 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 32
+    },
+    {
+      "group_key": "thickness",
+      "code": "19",
+      "name": "19 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 33
+    },
+    {
+      "group_key": "thickness",
+      "code": "20",
+      "name": "20 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 34
+    },
+    {
+      "group_key": "thickness",
+      "code": "21",
+      "name": "21 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 35
+    },
+    {
+      "group_key": "thickness",
+      "code": "22",
+      "name": "22 სმ",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 36
+    },
+    {
+      "group_key": "color",
+      "code": "WH",
+      "name": "თეთრი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 3
+    },
+    {
+      "group_key": "color",
+      "code": "BL",
+      "name": "შავი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 4
+    },
+    {
+      "group_key": "color",
+      "code": "YE",
+      "name": "ყვითელი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 5
+    },
+    {
+      "group_key": "color",
+      "code": "GR",
+      "name": "ნაცრისფერი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 6
+    },
+    {
+      "group_key": "color",
+      "code": "GN",
+      "name": "მწვანე",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 7
+    },
+    {
+      "group_key": "color",
+      "code": "RD",
+      "name": "წითელი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 8
+    },
+    {
+      "group_key": "color",
+      "code": "BE",
+      "name": "ლურჯი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 9
+    },
+    {
+      "group_key": "color",
+      "code": "CR",
+      "name": "კრემისფერი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 10
+    },
+    {
+      "group_key": "color",
+      "code": "BR",
+      "name": "ყავისფერი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 11
+    },
+    {
+      "group_key": "color",
+      "code": "RS",
+      "name": "ვარდისფერი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 12
+    },
+    {
+      "group_key": "color",
+      "code": "TB",
+      "name": "თამბაქოსფერი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 13
+    },
+    {
+      "group_key": "color",
+      "code": "GL",
+      "name": "ოქროს ფერი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 14
+    },
+    {
+      "group_key": "color",
+      "code": "BU",
+      "name": "ცისფერი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 15
+    },
+    {
+      "group_key": "surface",
+      "code": "1",
+      "name": "ნაკეთობა",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 4
+    },
+    {
+      "group_key": "surface",
+      "code": "2",
+      "name": "დაჭრილი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 5
+    },
+    {
+      "group_key": "surface",
+      "code": "3",
+      "name": "დაბუჩადებული",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 6
+    },
+    {
+      "group_key": "surface",
+      "code": "4",
+      "name": "გაპრიალებული",
+      "description": "POLISHED-გაპრიალებული",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 7
+    },
+    {
+      "group_key": "surface",
+      "code": "5",
+      "name": "კონდიცირებული",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 8
+    },
+    {
+      "group_key": "surface",
+      "code": "6",
+      "name": "BRUSHED",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 9
+    },
+    {
+      "group_key": "surface",
+      "code": "7",
+      "name": "HONED",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 10
+    },
+    {
+      "group_key": "surface",
+      "code": "8",
+      "name": "ქვის ჭავლით დამუშავება",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 11
+    },
+    {
+      "group_key": "surface",
+      "code": "9",
+      "name": "ჯაგრისით დამუშავება",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 12
+    },
+    {
+      "group_key": "surface",
+      "code": "10",
+      "name": "დამწვარი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 13
+    },
+    {
+      "group_key": "surface",
+      "code": "11",
+      "name": "ნახევრად გლუვი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 14
+    },
+    {
+      "group_key": "surface",
+      "code": "12",
+      "name": "დაძველებული",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 15
+    },
+    {
+      "group_key": "surface",
+      "code": "13",
+      "name": "ღარი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 16
+    },
+    {
+      "group_key": "surface",
+      "code": "14",
+      "name": "კარნიზი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 17
+    },
+    {
+      "group_key": "surface",
+      "code": "15",
+      "name": "დაზოლილი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 18
+    },
+    {
+      "group_key": "surface",
+      "code": "16",
+      "name": "ჩამოტეხილი ზედაპირით",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 19
+    },
+    {
+      "group_key": "surface",
+      "code": "17",
+      "name": "HARD BRUSHED",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 20
+    },
+    {
+      "group_key": "surface",
+      "code": "18",
+      "name": "რელიეფური",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 21
+    },
+    {
+      "group_key": "surface",
+      "code": "19",
+      "name": "გარბილი",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 22
+    },
+    {
+      "group_key": "surface",
+      "code": "20",
+      "name": "LEATHER",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 23
+    },
+    {
+      "group_key": "surface",
+      "code": "21",
+      "name": "ბრექჩა",
+      "description": "",
+      "source_sheet": "მზა პრდქ. მონაცემები.",
+      "source_row": 24
+    }
+  ]
+}
